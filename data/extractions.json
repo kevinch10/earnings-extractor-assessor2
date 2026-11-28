@@ -1997,5 +1997,74 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/50493/000143774926038232/ex_1050620.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/50493/000143774926038232/0001437749-26-038232-index.htm",
     "saved_at": "2026-11-27T06:08:45+08:00"
+  },
+  {
+    "cik": "1333822",
+    "company": "SemiLEDs Corp",
+    "accession": "0001193125-26-479475",
+    "release_date": "2026-11-27",
+    "period_end": "2026-08-31",
+    "period_label": "quarter ended 31 August 2026",
+    "figures": {
+      "revenue": {
+        "value": 6.416,
+        "unit": "USD millions",
+        "quote": "Revenues, net | $ | 6,416"
+      },
+      "operating_income": {
+        "value": 0.454,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 454"
+      },
+      "net_income": {
+        "value": 0.64,
+        "unit": "USD millions",
+        "quote": "Net income (loss) attributable to SemiLEDs stockholders | $ | 640"
+      },
+      "diluted_eps": {
+        "value": 0.08,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | 0.08"
+      }
+    },
+    "guidance": {
+      "text": "The company expects to keep receiving buy-sell purchase orders for equipment in fiscal year 2027.",
+      "quote": "the Company anticipates continuing to receive buy-sell purchase orders in fiscal year 2027"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Fourth-quarter revenue fell to $6.4 million from $9.1 million in the third quarter.",
+        "quote": "Revenue for the fourth quarter of fiscal 2026 was $6.4 million, compared to $9.1 million in the third quarter of fiscal 2026."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin fell to 23% from 27%, and operating margin fell to 7% from 16%, against the third quarter.",
+        "quote": "GAAP gross margin for the fourth quarter of fiscal 2026 decreased to 23%, compared to 27% for the third quarter of fiscal 2026. Operating margin for the fourth quarter of fiscal 2026 decreased to 7%, compared to 16% for the third quarter of fiscal 2026."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "Net income for the quarter was $640 thousand, or $0.08 per diluted share, down from $1.5 million in the third quarter.",
+        "quote": "GAAP net income attributable to SemiLEDs stockholders for the fourth quarter of fiscal 2026 was $640 thousand, or $0.08 per diluted share"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "Because of buy-sell orders and business uncertainty, revenue and other items may vary significantly in future quarters.",
+        "quote": "As a result of these purchase orders and the associated uncertainty of the business, the Company’s revenue, cost of revenues, receivables, inventories and customer deposits may vary significantly over future quarters."
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The release reports lower revenue and margins than the third quarter and warns that results may vary significantly because of business uncertainty."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1333822-0001193125-26-479475.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
+    "saved_at": "2026-11-29T06:08:23+08:00"
   }
 ]
