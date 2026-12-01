@@ -2066,5 +2066,99 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
     "saved_at": "2026-11-29T06:08:23+08:00"
+  },
+  {
+    "cik": "2052053",
+    "company": "Powerlaw Corp.",
+    "accession": "0001213900-26-124958",
+    "release_date": "2026-11-30",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the fund has realised net gains across the portfolio since its May listing and has launched monthly distributions and share repurchases.",
+        "quote": "Since our May listing, we have realized net gains across the portfolio, launched monthly distributions, repurchased shares and waived remaining lockups early to improve trading liquidity."
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says closing the discount between the share price and NAV is the top priority and that more work is needed.",
+        "quote": "Closing the discount between Powerlaw’s share price and NAV is our highest priority, and we recognize there is more work to do."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CIO says the fund ended the year with a $666.5 million portfolio across 19 companies, including new investments in machine intelligence, space and defence.",
+        "quote": "We ended the fiscal year with a $666.5 million investment portfolio spanning 19 companies, including new investments in machine intelligence, space and defense."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management cites realised gains and new investments, but says closing the discount to NAV needs more work and that it cannot control the share price."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/2052053-0001213900-26-124958.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2052053/000121390026124958/ea031383401_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2052053/000121390026124958/0001213900-26-124958-index.htm",
+    "saved_at": "2026-12-02T06:08:46+08:00"
+  },
+  {
+    "cik": "789933",
+    "company": "NACCO INDUSTRIES INC",
+    "accession": "0000789933-26-000191",
+    "release_date": "2026-11-30",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The presentation expects recurring annual EBITDA of $50 million from current businesses, with projects signed in 2025 adding $11 million a year from 2026.",
+        "quote": "Expected recurring Annual EBITDA of $50M from current businesses - Projects signed in 2025 expected to add $11M of annual EBITDA, starting in 2026"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The presentation expects Environmental Solutions to become profitable in Q4 2026 and in 2027.",
+        "quote": "Environmental Solutions Expected to Achieve Profitability in Q4 2026 and in 2027"
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The presentation says slower regulatory approvals pushed mitigation credit sales into later years, deferring rather than removing revenue.",
+        "quote": "Slower regulatory approvals pushed mitigation credit sales into later years – deferring revenues, not eliminating them"
+      },
+      {
+        "id": "M4",
+        "topic": "profit",
+        "claim": "The presentation expects near-term earnings from Minerals and Royalties to moderate, while Contract Mining performance improved.",
+        "quote": "Contract Mining: Improved performance • Minerals & Royalties: Near-term earnings expected to moderate"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The presentation stresses growth and recurring EBITDA, but notes delayed mitigation timing, moderating royalty earnings and a cautious view of MLMC."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/789933-0000789933-26-000191.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/nacconovember2026investo.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/0000789933-26-000191-index.htm",
+    "saved_at": "2026-12-02T06:08:46+08:00"
   }
 ]
