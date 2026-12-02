@@ -2160,5 +2160,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/nacconovember2026investo.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/0000789933-26-000191-index.htm",
     "saved_at": "2026-12-02T06:08:46+08:00"
+  },
+  {
+    "cik": "1477720",
+    "company": "Asana, Inc.",
+    "accession": "0001628280-26-076465",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 219.26,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 219,260"
+      },
+      "operating_income": {
+        "value": -31.64,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (31,640)"
+      },
+      "net_income": {
+        "value": -33.168,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (33,168)"
+      },
+      "diluted_eps": {
+        "value": -0.14,
+        "unit": "USD per share",
+        "quote": "GAAP net loss per share, diluted | $ | (0.14)"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027, Asana expects revenues of $221 million to $223 million, growth of about 8% year over year.",
+      "quote": "Revenues of $221 million to $223 million, representing year-over-year growth of approximately 8%."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says third-quarter revenue exceeded the high end of guidance.",
+        "quote": "Q3 revenue exceeded the high end of our guidance, and non-GAAP operating margin expanded approximately 230 basis points year over year"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CFO says lower infrastructure and model costs and cost discipline let Asana reinvest and still expand margins.",
+        "quote": "Lower infrastructure and model costs, together with continued cost discipline, enable us to reinvest in our agentic applications and still expand margins."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says Asana is raising its full-year revenue and non-GAAP operating income guidance.",
+        "quote": "Based on our Q3 performance and outlook, we are raising our full-year revenue and non-GAAP operating income guidance."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says the business strengthened, with improving retention and faster growth in customers spending $100,000 or more.",
+        "quote": "Our business strengthened again this quarter, with improving retention and the number of customers spending $100,000 or more growing at its fastest pace in six quarters"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the business strengthened again, and the CFO says revenue beat guidance and the full-year guidance is raised."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1477720-0001628280-26-076465.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/asana8-kex991q3fy27.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/0001628280-26-076465-index.htm",
+    "saved_at": "2026-12-03T06:08:47+08:00"
+  },
+  {
+    "cik": "29644",
+    "company": "DONALDSON Co INC",
+    "accession": "0000029644-26-000130",
+    "release_date": "2026-12-02",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1028.7,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 1,028.7"
+      },
+      "operating_income": {
+        "value": 172.5,
+        "unit": "USD millions",
+        "quote": "Operating income | 172.5"
+      },
+      "net_income": {
+        "value": 126.3,
+        "unit": "USD millions",
+        "quote": "Net earnings | $ | 126.3"
+      },
+      "diluted_eps": {
+        "value": 1.07,
+        "unit": "USD per share",
+        "quote": "Net EPS – diluted | $ | 1.07"
+      }
+    },
+    "guidance": {
+      "text": "Donaldson expects fiscal 2027 EPS of $4.29 to $4.45, up from its prior range of $4.22 to $4.38.",
+      "quote": "Fiscal 2027 EPS is expected to be within a range of $4.29 and $4.45, an increase from prior guidance of between $4.22 and $4.38"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO describes record first-quarter earnings, with broad sales growth, strong gross margin and operating margin expansion.",
+        "quote": "Our record first quarter earnings results, highlighted by broad-based sales growth, strong gross margin performance through pricing and volume, and operating margin expansion, demonstrate the strength of our balanced portfolio and focused execution"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says Donaldson is raising its full-year EPS and operating margin guidance.",
+        "quote": "Given our strong start to fiscal 2027, combined with continued momentum across our businesses, we are raising our full-year EPS and operating margin guidance."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the company is working towards better operational efficiency in Industrial Solutions.",
+        "quote": "We delivered our technology-led solutions to serve strengthening demand across many of our key markets while working towards improved operational efficiency within our Industrial Solutions segment."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter a record and a strong start, and raises full-year EPS and margin guidance."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/29644-0000029644-26-000130.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/0000029644-26-000130-index.htm",
+    "saved_at": "2026-12-03T06:08:47+08:00"
   }
 ]
