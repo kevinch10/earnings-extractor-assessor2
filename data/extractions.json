@@ -2292,5 +2292,140 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/0000029644-26-000130-index.htm",
     "saved_at": "2026-12-03T06:08:47+08:00"
+  },
+  {
+    "cik": "1856437",
+    "company": "Victoria's Secret & Co.",
+    "accession": "0001856437-26-000029",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1636.782,
+        "unit": "USD millions",
+        "quote": "Net Sales | $ | 1,636,782 | $ | 1,471,519"
+      },
+      "operating_income": {
+        "value": 12.078,
+        "unit": "USD millions",
+        "quote": "Operating Income (Loss) | 12,078 | (19,072)"
+      },
+      "net_income": {
+        "value": -4.818,
+        "unit": "USD millions",
+        "quote": "Net Loss Attributable to Victoria’s Secret & Co. | $ | (4,818) | $ | (37,348)"
+      },
+      "diluted_eps": {
+        "value": -0.06,
+        "unit": "USD per share",
+        "quote": "Net Loss Per Diluted Share Attributable to Victoria’s Secret & Co. | $ | (0.06) | $ | (0.46)"
+      }
+    },
+    "guidance": {
+      "text": "The company now expects fiscal 2026 net sales of $7.197 billion to $7.237 billion, up from its earlier range of $7.100 billion to $7.180 billion.",
+      "quote": "The Company is now forecasting fiscal year 2026 net sales to be in the range of $7.197 billion to $7.237 billion, an increase compared to the previously communicated guidance range of $7.100 billion to $7.180 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company delivered its sixth consecutive quarter of comparable sales growth, with strength across brands and channels.",
+        "quote": "We delivered our sixth consecutive quarter of comparable sales growth, with broad-based strength across Victoria’s Secret, PINK and Beauty, and across channels, geographies and customer cohorts."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CFO says net sales rose 11%, above the top of guidance, with 9% growth in North America and 22% internationally.",
+        "quote": "Net sales increased 11%, exceeding the high end of our guidance, supported by 9% growth in North America and 22% growth internationally."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CFO says operating income improved meaningfully year on year, while transportation costs were elevated.",
+        "quote": "We also delivered meaningful year-over-year improvement in operating income as we continued to drive regular price selling, while managing near-term elevated transportation costs."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company is raising its full-year 2026 net sales guidance.",
+        "quote": "Looking ahead, we are raising our full year 2026 net sales guidance and remain focused on continued execution of our Path to Potential strategy to create long-term value for shareholders."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO stress sales growth above guidance and a raised outlook, noting only a thoughtful customer and elevated transportation costs."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1856437-0001856437-26-000029.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/ex991vsxyq32026earningsrel.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/0001856437-26-000029-index.htm",
+    "saved_at": "2026-12-04T06:08:51+08:00"
+  },
+  {
+    "cik": "813298",
+    "company": "DESTINATION XL GROUP, INC.",
+    "accession": "0001193125-26-485982",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 97.684,
+        "unit": "USD millions",
+        "quote": "Sales | $ | 97,684 | $ | 101,879"
+      },
+      "operating_income": {
+        "value": -11.148,
+        "unit": "USD millions",
+        "quote": "Operating loss | (11,148 | ) | (5,719 | )"
+      },
+      "net_income": {
+        "value": -11.22,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (11,220 | ) | $ | (4,120 | )"
+      },
+      "diluted_eps": {
+        "value": -0.2,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.20 | ) | $ | (0.08 | )"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The interim CEO says September was the strongest month for comparable sales in three years, helped by conversion and higher spend per transaction.",
+        "quote": "Our third quarter results reflected encouraging momentum in September, which represented our strongest monthly comparable sales performance in three years and reflected improvements in conversion and higher dollars per transaction."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The interim CEO says traffic softened in October because of macroeconomic factors, bringing the quarter in line with the first half.",
+        "quote": "Traffic softened in October across both our stores and digital channels, driven by several macroeconomic factors beyond our control that created pressure on sales and brought our third quarter results in line with our trends from the first half of the year."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The interim CEO says the company is increasing targeted marketing spend while managing inventory, margins, expenses and cash with discipline.",
+        "quote": "We are increasing targeted marketing investments to attract new and returning customers while continuing to manage inventory, margins, expenses, and cash with discipline"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The interim CEO expects the strategy to increase traffic and market share and improve profitability.",
+        "quote": "We expect these efforts to increase traffic and market share, improve profitability, and create value for our stockholders"
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The interim CEO notes softer October traffic and macroeconomic pressure, and calls reversing the traffic decline the highest priority."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/813298-0001193125-26-485982.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526485982/dxlg-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526485982/0001193125-26-485982-index.htm",
+    "saved_at": "2026-12-04T06:08:51+08:00"
   }
 ]
