@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T18:37:43+08:00",
+  "fetched_at": "2026-12-04T18:48:01+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-03&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 25 KB in 103 ms"
+      "detail": "HTTP 200, 25 KB in 170 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 60 ms"
+      "detail": "HTTP 200, 148 KB in 238 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 53 ms"
+      "detail": "HTTP 200, 156 KB in 118 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 64 ms"
+      "detail": "HTTP 200, 153 KB in 59 ms"
     },
     {
       "name": "Samsara Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 223 ms"
+      "detail": "HTTP 200, 1 KB in 57 ms"
     },
     {
       "name": "Samsara Inc. filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/0001628280-26-077098-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 125 ms"
+      "detail": "HTTP 200, 10 KB in 41 ms"
     },
     {
       "name": "Samsara Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
       "ok": true,
-      "detail": "HTTP 200, 370 KB in 101 ms"
+      "detail": "HTTP 200, 370 KB in 77 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 44 ms"
+      "detail": "HTTP 200, 1 KB in 197 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/ea031442301ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 18 KB in 168 ms"
+      "detail": "HTTP 200, 18 KB in 155 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 65 ms"
+      "detail": "HTTP 200, 3,175 KB in 186 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 92 ms"
+      "detail": "HTTP 200, 4,447 KB in 81 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 83 ms"
+      "detail": "HTTP 200, 2,745 KB in 166 ms"
     },
     {
       "name": "Samsara Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001642896.json",
       "ok": true,
-      "detail": "HTTP 200, 964 KB in 101 ms"
+      "detail": "HTTP 200, 964 KB in 184 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 130 ms"
+      "detail": "HTTP 200, 354 KB in 68 ms"
     },
     {
       "name": "SHOE STATION GROUP INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895447.json",
       "ok": true,
-      "detail": "HTTP 200, 2,421 KB in 134 ms"
+      "detail": "HTTP 200, 2,421 KB in 357 ms"
     },
     {
       "name": "Dell Technologies Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
       "ok": true,
-      "detail": "HTTP 200, 3,481 KB in 87 ms"
+      "detail": "HTTP 200, 3,481 KB in 103 ms"
     },
     {
       "name": "Powerlaw Corp. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002052053.json",
       "ok": true,
-      "detail": "HTTP 200, 9 KB in 164 ms"
+      "detail": "HTTP 200, 9 KB in 106 ms"
     },
     {
       "name": "DESTINATION XL GROUP, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000813298.json",
       "ok": true,
-      "detail": "HTTP 200, 2,386 KB in 291 ms"
+      "detail": "HTTP 200, 2,386 KB in 559 ms"
     }
   ],
   "files": [
