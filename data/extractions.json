@@ -2578,5 +2578,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
     "saved_at": "2026-12-06T06:08:11+08:00"
+  },
+  {
+    "cik": "74046",
+    "company": "Oil-Dri Corp of America",
+    "accession": "0001628280-26-077706",
+    "release_date": "2026-12-07",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 127.908,
+        "unit": "USD millions",
+        "quote": "Net Sales | $ | 127,908 | 100.0 | % | $ | 120,486"
+      },
+      "operating_income": {
+        "value": 17.124,
+        "unit": "USD millions",
+        "quote": "Income from Operations | 17,124 | 13.4 | % | 16,954"
+      },
+      "net_income": {
+        "value": 13.585,
+        "unit": "USD millions",
+        "quote": "Net Income | 13,585 | 10.6 | % | 15,456"
+      },
+      "diluted_eps": {
+        "value": 0.94,
+        "unit": "USD per share",
+        "quote": "Diluted Common | $ | 0.94 | $ | 1.06"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2027 began with solid sales growth, led by cat litter and animal health products.",
+        "quote": "We began fiscal 2027 with solid top-line growth, led by increased sales of cat litter and animal health products."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says much higher freight and packaging costs put substantial pressure on gross profit and margins.",
+        "quote": "However, significantly higher freight and packaging costs put substantial pressure on gross profit dollars and margins."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CEO says net income fell year on year despite price increases, efficiencies and expense control.",
+        "quote": "Even after executing price increases, operational efficiencies, and disciplined expense management, net income decreased year-over-year."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says the quarter ended with a record cash position.",
+        "quote": "We also concluded the quarter with a record cash position, underscoring the strength of our balance sheet."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO welcomes solid sales growth and record cash but calls it a challenging quarter, with cost pressure and lower net income."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/74046-0001628280-26-077706.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/odcf27q1ex991-earningsrele.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/0001628280-26-077706-index.htm",
+    "saved_at": "2026-12-09T06:07:51+08:00"
+  },
+  {
+    "cik": "1002590",
+    "company": "STAR GROUP, L.P.",
+    "accession": "0001171843-26-007941",
+    "release_date": "2026-12-07",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 293.503,
+        "unit": "USD millions",
+        "quote": "Total sales | 293,503 | 247,692"
+      },
+      "operating_income": {
+        "value": -2.682,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | (2,682 | ) | (40,943"
+      },
+      "net_income": {
+        "value": -3.352,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | (3,352 | ) | $ | (28,671"
+      },
+      "diluted_eps": {
+        "value": -0.1,
+        "unit": "USD per share",
+        "quote": "Basic and diluted income (loss) per Limited Partner Unit: | $ | (0.10"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the company closed fiscal 2026 with strong financial performance.",
+        "quote": "We closed out fiscal 2026 with strong financial performance, while also taking steps we believe will firmly position the Company going forward"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says full-year volume rose 2.7 percent and Adjusted EBITDA rose nearly 12 percent to over $152 million.",
+        "quote": "With home heating oil and propane volume up 2.7 percent – and Adjusted EBITDA rising nearly 12 percent, to over $152 million – we benefited from the colder temperatures experienced this past heating season"
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the company bought a propane business in November for about $5.1 million.",
+        "quote": "Subsequent to the end of the fiscal year, in November, we acquired a propane entity for approximately $5.1 million"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company can take further steps to improve its operating outlook and results.",
+        "quote": "We are pleased with what we’ve accomplished so far but look forward to the year ahead and believe the Company can take further steps to improve its operating outlook and overall results."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes strong financial performance for fiscal 2026 and looks forward to the year ahead."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1002590-0001171843-26-007941.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/exh_991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/0001171843-26-007941-index.htm",
+    "saved_at": "2026-12-09T06:07:51+08:00"
   }
 ]

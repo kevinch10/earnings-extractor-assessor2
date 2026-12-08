@@ -1,0 +1,174 @@
+Company: STAR GROUP, L.P. (CIK 1002590)
+Accession: 0001171843-26-007941
+Results released: 2026-12-07
+Press release: https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/exh_991.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/0001171843-26-007941-index.htm
+Saved: 2026-12-09T06:07:51+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 exh_991.htm EXHIBIT 99.1
+EXHIBIT 99.1
+Star Group, L.P. Reports Fiscal 2026 Fourth Quarter Results
+STAMFORD, Conn., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Star Group, L.P. (the "Company" or "Star") (NYSE:SGU), a home energy distributor and services provider, today filed its annual report on Form 10-K with the SEC and announced financial results for the fiscal 2026 fourth quarter and year ended September 30, 2026.
+Three Months Ended September 30, 2026 Compared to the Three Months Ended September 30, 2025
+For the fiscal 2026 fourth quarter, Star reported an 18.5 percent increase in total revenue to $293.5 million compared with $247.7 million in the prior-year period, reflecting an increase in average selling prices, driven by higher wholesale product cost. The amount of home heating oil and propane sold during the fiscal 2026 fourth quarter declined by 1.0 million gallons, or 5.3 percent, to 19.0 million gallons, as the additional volume provided from acquisitions was more than offset by the impact of net customer attrition and other factors during this non-heating season.
+Star’s net loss declined by $25.3 million in the quarter, to $3.4 million, primarily due to a favorable change in the fair value of derivative instruments of $41.6 million, partially offset by a $3.9 million increase in the Adjusted EBITDA loss and a $9.7 million decrease in the Company’s income tax benefit. In addition, during the prior-year period, the Company benefited from a $3.8 million gain on the sale of a building and land at a New Jersey location which did not repeat in the current comparative period.
+The Company reported a fourth quarter Adjusted EBITDA loss (a non-GAAP measure defined below) of $36.9 million, up $3.9 million year-over-year, as higher home heating oil and propane per gallon margins, an improvement in service and installation profitability and the additional gross profit from other petroleum products were more than offset by higher operating expenses and the lower volume of home heating oil and propane sold.
+“We closed out fiscal 2026 with strong financial performance, while also taking steps we believe will firmly position the Company going forward,” said Jeff Woosnam, Star Group’s President and Chief Executive Officer. “With home heating oil and propane volume up 2.7 percent – and Adjusted EBITDA rising nearly 12 percent, to over $152 million – we benefited from the colder temperatures experienced this past heating season while, at the same time, meeting customer demands with minimal disruptions despite the operating challenges presented by extreme weather conditions, most notably in the second quarter. Our mission remains focused on capitalizing on opportunities to grow the Company by making selective acquisitions, streamlining operations when appropriate, and investing in expanding our service and installation business. Subsequent to the end of the fiscal year, in November, we acquired a propane entity for approximately $5.1 million that was nearly l.2 million gallons in size. We are pleased with what we’ve accomplished so far but look forward to the year ahead and believe the Company can take further steps to improve its operating outlook and overall results.”
+Twelve Months Ended September 30, 2026 Compared to the Twelve Months Ended September 30, 2025
+For the twelve months ended September 30, 2026, Star reported a 9.7 percent increase in total revenue to $2.0 billion, reflecting higher volume of home heating oil and propane product sold and an increase in selling prices in response to higher wholesale product costs. The volume of home heating oil and propane sold during fiscal 2026 increased by 7.6 million gallons, or 2.7 percent, to 290.2 million gallons, reflecting colder temperatures and the additional volume provided from acquisitions, more than offsetting net customer attrition and other factors. Temperatures in Star’s geographic areas of operation for fiscal 2026 were 11.5 percent colder than during the prior-year period and 2.9 percent colder than normal, as reported by the National Oceanic and Atmospheric Administration.
+For the twelve months ended September 30, 2026, Star’s net income increased $39.2 million, to $112.7 million, compared to the prior-year period, primarily due to a $43.0 million favorable change in the fair value of derivative instruments, a $16.0 million increase in Adjusted EBITDA, and a $1.3 million decrease in depreciation and amortization expense, partially offset by a $17.3 million increase in income tax expense. In addition, during the prior-year period, the Company benefited from a $3.8 million gain on the sale of a building and land at a New Jersey location which did not repeat in the current fiscal year.
+Adjusted EBITDA for fiscal 2026 increased by $16.0 million, or 11.7%, to $152.4 million compared to fiscal 2025, primarily due to an $11.3 million increase in Adjusted EBITDA in the Company’s base business and $6.6 million higher Adjust EBITDA contributed by recent acquisitions, partially offset by a $1.9 million increase in expense related to the Company's weather hedge contracts due to the colder temperatures. Temperatures experienced during the weather hedge period ending March 31, 2026 were colder than in the prior-year period and, therefore, the Company recorded an expense under the weather hedge contracts of $5.0 million in fiscal 2026 versus a $3.1 million expense recorded in fiscal 2025. The Adjusted EBITDA in the base business rose due to higher home heating oil and propane volumes, an increase in home heating oil and propane per gallon margins, and higher installation profitability, partially reduced by an increase in delivery, branch and service-related expenses.
+EBITDA and Adjusted EBITDA (Non-GAAP Financial Measures)
+EBITDA (Earnings from continuing operations before net interest expense, income taxes, depreciation and amortization) and Adjusted EBITDA (Earnings from continuing operations before net interest expense, income taxes, depreciation and amortization, (increase) decrease in the fair value of derivatives, other income (loss), net, multiemployer pension plan withdrawal charge, gain or loss on debt redemption, goodwill impairment, and other non-cash and non-operating charges) are non-GAAP financial measures that are used as supplemental financial measures by management and external users of the Company’s financial statements, such as investors, commercial banks and research analysts, to assess Star’s position with regard to the following:
+compliance with certain financial covenants included in our debt agreements;
+financial performance without regard to financing methods, capital structure, income taxes or historical cost basis;
+operating performance and return on invested capital compared to those of other companies in the retail distribution of refined petroleum products, without regard to financing methods and capital structure;
+ability to generate cash sufficient to pay interest on our indebtedness and to make distributions to our partners; and
+the viability of acquisitions and capital expenditure projects and the overall rates of return of alternative investment opportunities.
+The method of calculating Adjusted EBITDA may not be consistent with that of other companies, and EBITDA and Adjusted EBITDA both have limitations as analytical tools and so should not be viewed in isolation but in conjunction with measurements that are computed in accordance with GAAP. Some of the limitations of EBITDA and Adjusted EBITDA are as follows:
+EBITDA and Adjusted EBITDA do not reflect cash used for capital expenditures;
+although depreciation and amortization are non-cash charges, the assets being depreciated or amortized often will have to be replaced and EBITDA and Adjusted EBITDA do not reflect the cash requirements for such replacements;
+EBITDA and Adjusted EBITDA do not reflect changes in, or cash requirements for, working capital;
+EBITDA and Adjusted EBITDA do not reflect the cash necessary to make payments of interest or principal on indebtedness; and
+EBITDA and Adjusted EBITDA do not reflect the cash required to pay taxes.
+REMINDER:
+Members of Star's management team will host a webcast and conference call at 11:00 a.m. Eastern Time tomorrow, December 8, 2026. The webcast will be accessible on the company’s website, at www.stargrouplp.com, and the telephone number for the conference call is 888-346-3470 (or 412-317-5169 for international callers).
+About Star Group, L.P.
+Star Group, L.P. is a full service provider specializing in the sale of home heating products and services to residential and commercial customers to heat their homes and buildings. The Company also sells and services heating and air conditioning equipment to its home heating oil and propane customers and, to a lesser extent, provides these offerings to customers outside of its home heating oil and propane customer base. Star also sells diesel, gasoline and home heating oil on a delivery only basis. We believe Star is the nation's largest retail distributor of home heating oil based upon sales volume. Including its propane locations, Star serves customers in the more northern and eastern states within the Northeast and Mid-Atlantic U.S. regions. Additional information is available by obtaining the Company's SEC filings at www.sec.gov and by visiting Star's website at www.stargrouplp.com, where unit holders may request a hard copy of Star’s complete audited financial statements free of charge.
+Forward Looking Information
+This news release includes "forward-looking statements" which represent the Company’s expectations or beliefs concerning future events that involve risks and uncertainties, including the impact of geopolitical events, such as the ongoing military conflicts in Ukraine and the Middle East, on wholesale product cost volatility, tariff regimes, the price and supply of the products that we sell, our ability to purchase sufficient quantities of product to meet our customer’s needs, rapid increases in levels of inflation, the consumption patterns of our customers, our ability to obtain satisfactory gross profit margins, the effect of weather conditions on our financial performance, our ability to obtain new customers and retain existing customers, our ability to make strategic acquisitions, the impact of litigation, natural gas conversions and electrification of heating systems, pandemic and future global health pandemics, recessionary economic conditions, future union relations and the outcome of current and future union negotiations, the impact of current and future governmental regulations, including federal, state and municipal laws restricting greenhouse gases ("GHG") emissions and federal, state and local environmental, health, and safety regulations, the ability to attract and retain employees, customer credit worthiness, counterparty credit worthiness, marketing plans, cyber-attacks, global supply chain issues, labor shortages and new technology, including alternative methods for heating and cooling residences. All statements other than statements of historical facts included in this Report including, without limitation, the statements under “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and elsewhere herein, are forward-looking statements. Without limiting the foregoing, the words “believe,” “anticipate,” “plan,” “expect,” “seek,” “estimate,” and similar expressions are intended to identify forward-looking statements. Although we believe that the expectations reflected in such forward-looking statements are reasonable, we can give no assurance that such expectations will prove to be correct. Actual results may differ materially from those projected as a result of certain risks and uncertainties. These risks and uncertainties include, but are not limited to, those set forth under the heading "Risk Factors" and "Business Strategy" in our Annual Report on Form 10-K (the "Form 10-K") for the fiscal year ended September 30, 2026. Important factors that could cause actual results to differ materially from the Company’s expectations ("Cautionary Statements") are disclosed in this news release and in the Company’s Form 10-K and our Quarterly Reports on Form 10-Q. All subsequent written and oral forward-looking statements attributable to the Company or persons acting on its behalf are expressly qualified in their entirety by the Cautionary Statements. Unless otherwise required by law, the Company undertakes no obligation to update or revise any forward-looking statements, whether as a result of new information, future events or otherwise after the date of this news release.
+(financials follow)
+STAR GROUP, L.P. AND SUBSIDIARIES
+CONSOLIDATED BALANCE SHEETS
+September 30,
+(in thousands) | 2026 | 2025
+ASSETS
+Current assets
+Cash and cash equivalents | $ | 19,655 | $ | 24,683
+Receivables, net of allowance of $7,129 and $7,196, respectively | 125,495 | 102,119
+Inventories | 67,393 | 47,022
+Fair asset value of derivative instruments | 59,525 | 790
+Prepaid expenses and other current assets | 38,145 | 32,667
+Total current assets | 310,213 | 207,281
+Property and equipment, net | 130,864 | 128,605
+Operating lease right-of-use assets | 89,922 | 93,264
+Goodwill | 295,592 | 293,350
+Intangibles, net | 109,199 | 124,892
+Restricted cash | 250 | 250
+Captive insurance collateral | 81,121 | 78,189
+Deferred charges and other assets, net | 11,898 | 11,500
+Total assets | $ | 1,029,059 | $ | 937,331
+LIABILITIES AND PARTNERS’ CAPITAL
+Current liabilities
+Accounts payable | $ | 44,181 | $ | 33,667
+Revolving credit facility borrowings | 2,342 | —
+Fair liability value of derivative instruments | — | 1,398
+Current maturities of long-term debt | 25,000 | 21,000
+Current portion of operating lease liabilities | 19,632 | 19,934
+Accrued expenses and other current liabilities | 135,558 | 119,497
+Unearned service contract revenue | 67,793 | 66,927
+Customer credit balances | 74,407 | 86,810
+Total current liabilities | 368,913 | 349,233
+Long-term debt | 142,382 | 167,118
+Long-term operating lease liabilities | 73,727 | 77,206
+Deferred tax liabilities, net | 49,462 | 30,823
+Other long-term liabilities | 15,157 | 16,171
+Partners’ capital
+Common unitholders (32,800 and 33,278 units issued and outstanding at September 30, 2026 and 2025, respectively) | 395,486 | 314,733
+General partner (326 units issued and outstanding at September 30, 2026 and 2025, respectively) | (7,213 | ) | (6,605 | )
+Accumulated other comprehensive loss, net of taxes | (8,855 | ) | (11,348 | )
+Total partners’ capital | 379,418 | 296,780
+Total liabilities and partners’ capital | $ | 1,029,059 | $ | 937,331
+STAR GROUP, L.P. AND SUBSIDIARIES CONSOLIDATED STATEMENTS OF OPERATIONS
+Three Months Ended September 30, | Twelve Months Ended September 30,
+(in thousands, except per unit data) | 2026 | 2025 | 2026 | 2025
+(unaudited) | (unaudited)
+Sales:
+Product | $ | 202,377 | $ | 156,879 | $ | 1,607,157 | $ | 1,437,601
+Installations and services | 91,126 | 90,813 | 350,388 | 346,817
+Total sales | 293,503 | 247,692 | 1,957,545 | 1,784,418
+Cost and expenses:
+Cost of product | 158,793 | 112,221 | 1,034,967 | 912,391
+Cost of installations and services | 75,154 | 76,046 | 314,727 | 309,161
+(Increase) decrease in the fair value of derivative instruments | (42,992 | ) | (1,428 | ) | (56,390 | ) | (13,390 | )
+Delivery and branch expenses | 89,650 | 85,927 | 428,306 | 400,830
+Depreciation and amortization expenses | 8,775 | 9,340 | 34,148 | 35,352
+General and administrative expenses | 7,611 | 7,584 | 31,959 | 30,518
+Finance charge income | (806 | ) | (1,055 | ) | (4,836 | ) | (4,915 | )
+Operating income (loss) | (2,682 | ) | (40,943 | ) | 174,664 | 114,471
+Interest expense, net | (2,723 | ) | (3,209 | ) | (14,271 | ) | (14,323 | )
+Amortization of debt issuance costs | (261 | ) | (264 | ) | (1,047 | ) | (1,068 | )
+Other income, net | 77 | 3,822 | 77 | 3,822
+Income (loss) before income taxes | $ | (5,589 | ) | $ | (40,594 | ) | $ | 159,423 | $ | 102,902
+Income tax expense (benefit) | (2,237 | ) | (11,923 | ) | 46,691 | 29,407
+Net income (loss) | $ | (3,352 | ) | $ | (28,671 | ) | $ | 112,732 | $ | 73,495
+General Partner’s interest in net income (loss) | (33 | ) | (275 | ) | 1,104 | 677
+Limited Partners’ interest in net income (loss) | $ | (3,319 | ) | $ | (28,396 | ) | $ | 111,628 | $ | 72,818
+Per unit data (Basic and Diluted):
+Net income (loss) available to limited partners | $ | (0.10 | ) | $ | (0.84 | ) | $ | 3.39 | $ | 2.12
+Dilutive impact of theoretical distribution of earnings | — | — | 0.54 | 0.30
+Basic and diluted income (loss) per Limited Partner Unit: | $ | (0.10 | ) | $ | (0.84 | ) | $ | 2.85 | $ | 1.82
+Weighted average number of Limited Partner units outstanding (Basic and Diluted) | 32,815 | 33,616 | 32,905 | 34,276
+SUPPLEMENTAL INFORMATION STAR GROUP, L.P. AND SUBSIDIARIES
+RECONCILIATION OF EBITDA AND ADJUSTED EBITDA (Unaudited)
+Three Months Ended September 30,
+(in thousands) | 2026 | 2025
+Net loss | $ | (3,352 | ) | $ | (28,671 | )
+Plus:
+Income tax benefit | (2,237 | ) | (11,923 | )
+Amortization of debt issuance costs | 261 | 264
+Interest expense, net | 2,723 | 3,209
+Depreciation and amortization | 8,775 | 9,340
+EBITDA | 6,170 | (27,781 | )
+(Increase) / decrease in the fair value of derivative instruments | (42,992 | ) | (1,428 | )
+Other income, net | (77 | ) | (3,822 | )
+Adjusted EBITDA | (36,899 | ) | (33,031 | )
+Add / (subtract)
+Income tax benefit | 2,237 | 11,923
+Interest expense, net | (2,723 | ) | (3,209 | )
+Provision for losses on accounts receivable | 830 | 286
+Decrease in accounts receivables | 34,008 | 26,861
+Increase in inventories | (9,144 | ) | (3,656 | )
+Increase in customer credit balances | 34,609 | 30,213
+Change in deferred taxes | 7,767 | (1,845 | )
+Change in other operating assets and liabilities | (18,800 | ) | (13,135 | )
+Net cash provided by operating activities | $ | 11,885 | $ | 14,407
+Net cash used in investing activities | $ | (9,196 | ) | $ | (347 | )
+Net cash used in financing activities | $ | (10,037 | ) | $ | (17,459 | )
+Home heating oil and propane gallons sold | 19,000 | 20,000
+Other petroleum products | 27,400 | 32,300
+Total all products | 46,400 | 52,300
+SUPPLEMENTAL INFORMATION STAR GROUP, L.P. AND SUBSIDIARIES
+RECONCILIATION OF EBITDA AND ADJUSTED EBITDA (Unaudited)
+Twelve Months Ended September 30,
+(in thousands) | 2026 | 2025
+Net income | $ | 112,732 | $ | 73,495
+Plus:
+Income tax expense | 46,691 | 29,407
+Amortization of debt issuance costs | 1,047 | 1,068
+Interest expense, net | 14,271 | 14,323
+Depreciation and amortization | 34,148 | 35,352
+EBITDA | 208,889 | 153,645
+(Increase) / decrease in the fair value of derivative instruments | (56,390 | ) | (13,390 | )
+Other income, net | (77 | ) | (3,822 | )
+Adjusted EBITDA | 152,422 | 136,433
+Add / (subtract)
+Income tax expense | (46,691 | ) | (29,407 | )
+Interest expense, net | (14,271 | ) | (14,323 | )
+Provision for losses on accounts receivable | 7,281 | 6,879
+Increase in receivables | (30,396 | ) | (14,011 | )
+Increase in inventories | (20,359 | ) | (3,231 | )
+Decrease in customer credit balances | (12,904 | ) | (19,128 | )
+Change in deferred taxes | 17,751 | 8,527
+Change in other operating assets and liabilities | 16,255 | (789 | )
+Net cash provided by operating activities | $ | 69,088 | $ | 70,950
+Net cash used in investing activities | $ | (22,149 | ) | $ | (99,854 | )
+Net cash used in financing activities | $ | (51,967 | ) | $ | (63,748 | )
+Home heating oil and propane gallons sold | 290,200 | 282,600
+Other petroleum products | 113,100 | 123,900
+Total all products | 403,300 | 406,500
+CONTACT:
+Star Group, L.P. | Chris Witty
+Investor Relations | Darrow Associates
+203/328-7310 | 646/438-9385 or cwitty@darrowir.com
