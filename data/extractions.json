@@ -2710,5 +2710,128 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/exh_991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/0001171843-26-007941-index.htm",
     "saved_at": "2026-12-09T06:07:51+08:00"
+  },
+  {
+    "cik": "1614178",
+    "company": "Yext, Inc.",
+    "accession": "0001628280-26-077810",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 111.777,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 111,777"
+      },
+      "operating_income": {
+        "value": 15.988,
+        "unit": "USD millions",
+        "quote": "Income from operations | 15,988"
+      },
+      "net_income": {
+        "value": 11.644,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 11,644"
+      },
+      "diluted_eps": {
+        "value": 0.11,
+        "unit": "USD per share",
+        "quote": "Net income per share attributable to common stockholders, diluted | $ | 0.11"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "margins",
+        "claim": "Enterprise ARR growth accelerated in the quarter and the Adjusted EBITDA margin reached a record 31.6%.",
+        "quote": "Enterprise ARR growth accelerated in the fiscal third quarter, and we delivered a record Adjusted EBITDA margin of 31.6%,"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "Management believes it can sustain an Adjusted EBITDA margin of around 30% while investing in growth, though it may fluctuate.",
+        "quote": "We believe we can sustain an Adjusted EBITDA margin of around 30% while continuing to invest in growth, although this may fluctuate depending on our level of investment."
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CEO points to customer win-backs, expansions in the installed base and new logo wins this quarter.",
+        "quote": "reflected in the customer win-backs, expansions within our installed base, and new logo wins we saw this quarter."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO stresses accelerating enterprise ARR growth and a record margin, while noting the margin may fluctuate with investment."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1614178-0001628280-26-077810.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/ex991q3fy27earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/0001628280-26-077810-index.htm",
+    "saved_at": "2026-12-10T06:07:32+08:00"
+  },
+  {
+    "cik": "1817358",
+    "company": "Academy Sports & Outdoors, Inc.",
+    "accession": "0001817358-26-000160",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1444.665,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 1,444,665"
+      },
+      "operating_income": {
+        "value": 93.661,
+        "unit": "USD millions",
+        "quote": "Operating income | 93,661"
+      },
+      "net_income": {
+        "value": 74.284,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 74,284"
+      },
+      "diluted_eps": {
+        "value": 1.18,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 1.18"
+      }
+    },
+    "guidance": {
+      "text": "Academy raised its fiscal 2026 net sales guidance to $6,330 million to $6,390 million, from $6,230 million to $6,355 million given on 9 September 2026.",
+      "quote": "Net sales | $6,230 | $6,355 | $6,330 | $6,390"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Sales grew 4.4% in the quarter, with comparable sales up 0.5%.",
+        "quote": "We delivered another quarter of solid growth, with sales increasing 4.4%, which translated into a 0.5% positive comp,"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says inventory is healthy, the holiday strategy is in place and the company is confident of meeting its objectives.",
+        "quote": "We have healthy inventory levels, and a strong holiday strategy in place, and we remain confident in our ability to achieve our objectives and deliver sustainable long-term growth"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CFO says expense, inventory and capital discipline remain a priority in a value-focused and more promotional consumer environment.",
+        "quote": "Our disciplined approach to expense management, inventory management and capital allocation remains a priority as we navigate a value-focused and increasingly promotional consumer environment."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter solid growth and is confident; the CFO notes an increasingly promotional consumer environment."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1817358-0001817358-26-000160.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/exhibit991pressreleaseq320.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/0001817358-26-000160-index.htm",
+    "saved_at": "2026-12-10T06:07:32+08:00"
   }
 ]
