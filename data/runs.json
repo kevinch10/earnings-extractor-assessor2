@@ -8479,5 +8479,159 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-11T06:37:46+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-11-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 6,
+      "total": 7,
+      "failures": [
+        {
+          "name": "SABINE ROYALTY TRUST company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 7,
+      "checked": 7,
+      "rechecks": 5,
+      "confirmed": 0,
+      "mismatch": 0,
+      "cannot_check": 28
+    },
+    "companies": [
+      {
+        "cik": "1851484",
+        "company": "CITIUS ONCOLOGY, INC.",
+        "accession": "0001213900-26-126483",
+        "period_label": "two months ended 30 November 2026 (unit sales update)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "710752",
+        "company": "SABINE ROYALTY TRUST",
+        "accession": "0001193125-26-487939",
+        "period_label": "December 2026 distribution (September 2026 oil, August 2026 gas production)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "74046",
+        "company": "Oil-Dri Corp of America",
+        "accession": "0001628280-26-077706",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1002590",
+        "company": "STAR GROUP, L.P.",
+        "accession": "0001171843-26-007941",
+        "period_label": "quarter ended 30 September 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1614178",
+        "company": "Yext, Inc.",
+        "accession": "0001628280-26-077810",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 1,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1730168",
+        "company": "Broadcom Inc.",
+        "accession": "0001730168-26-000089",
+        "period_label": "quarter ended 1 November 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "75288",
+        "company": "OXFORD INDUSTRIES INC",
+        "accession": "0000075288-26-000106",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 1,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      }
+    ],
+    "headline": "Checked 7 extractions: 0 figures confirmed, 0 mismatches, 28 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-11T06:11:42+08:00",
+      "watch_brief": "briefs/2026-12-11-watch.md",
+      "brief_says": 22,
+      "saved_for_run": 22,
+      "match": true
+    },
+    "offline": false
   }
 ]
