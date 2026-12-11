@@ -2971,5 +2971,127 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/0000075288-26-000106-index.htm",
     "saved_at": "2026-12-11T06:11:42+08:00"
+  },
+  {
+    "cik": "936395",
+    "company": "CIENA CORP",
+    "accession": "0001628280-26-078279",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1797.581,
+        "unit": "USD millions",
+        "quote": "Total revenue | 1,797,581"
+      },
+      "operating_income": {
+        "value": 237.024,
+        "unit": "USD millions",
+        "quote": "Income from operations | 237,024"
+      },
+      "net_income": {
+        "value": 213.69,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 213,690"
+      },
+      "diluted_eps": {
+        "value": 1.47,
+        "unit": "USD per share",
+        "quote": "Diluted net income per potential common share | $ | 1.47"
+      }
+    },
+    "guidance": {
+      "text": "Ciena expects revenue of $1.85 billion, plus or minus $50 million, for the first fiscal quarter of 2027.",
+      "quote": "Providing guidance for revenue in the range of $1.85 billion plus or minus $50 million for the first fiscal quarter of 2027"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the fourth quarter capped an exceptional 2026 and that AI cannot scale without the network.",
+        "quote": "Q4 capped an exceptional 2026 for Ciena. Never before has the network played such a critical role in realizing the full potential of AI"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO says the fiscal 2026 results show growth, rising operating leverage and faster earnings growth.",
+        "quote": "Our exceptional fiscal 2026 financial results demonstrate Ciena's ability to capture unprecedented growth, increase operating leverage, and accelerate earnings"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says record orders and backlog leave Ciena ready to build on these results in fiscal 2027.",
+        "quote": "With record orders and backlog, we are poised to build on these results in fiscal 2027 and beyond."
+      },
+      {
+        "id": "M4",
+        "topic": "margins",
+        "claim": "The release says fourth-quarter gross margin was cut by about 3.4 points, mainly by an inventory charge.",
+        "quote": "Fiscal fourth quarter and 2026 gross margins were adversely impacted by approximately 3.4 points and 1 point, respectively, primarily due to a larger than anticipated non-cash excess and obsolete inventory charge."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO call the results exceptional and outstanding, and point to record orders and backlog; the only drag named is an inventory charge."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/936395-0001628280-26-078279.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/0001628280-26-078279-index.htm",
+    "saved_at": "2026-12-12T06:11:47+08:00"
+  },
+  {
+    "cik": "1334933",
+    "company": "URANIUM ENERGY CORP",
+    "accession": "0001437749-26-039288",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "UEC expects production of 110,000 to 125,000 pounds in the second quarter of fiscal 2027, about 50% more than in the first quarter.",
+      "quote": "we expect total second quarter production between 110,000 and 125,000 pounds, an increase of approximately 50% over the first quarter"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says regulatory delays slowed the ramp-up, but new header houses are now producing and output should rise about 50%.",
+        "quote": "While the pace of our ramp-up has been impacted by regulatory delays, recently approved header houses at Christensen Ranch are now producing."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says operations continue to produce at low cost, at a total cash cost of $30.91 per pound.",
+        "quote": "Our operations continue to deliver low-cost production, with a Total Cash Cost per Pound of $30.91."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the pipeline of mines advancing at once, backed by a debt-free balance sheet, sets UEC apart.",
+        "quote": "What sets UEC apart is the breadth and depth of our pipeline, with multiple mines and production platforms advancing concurrently, supported by the strength of our debt-free balance sheet."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says demand for uranium is the strongest the company has seen in decades.",
+        "quote": "demand for uranium is the strongest we have seen in decades."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO stresses strong demand, low costs and a debt-free balance sheet, while noting that regulatory delays slowed the ramp-up."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1334933-0001437749-26-039288.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/ex_1056496.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/0001437749-26-039288-index.htm",
+    "saved_at": "2026-12-12T06:11:47+08:00"
   }
 ]
