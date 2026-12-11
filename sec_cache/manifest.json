@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T18:53:12+08:00",
+  "fetched_at": "2026-12-11T19:08:23+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,91 +16,91 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-11",
       "ok": true,
-      "detail": "HTTP 200, 13 KB in 411 ms"
+      "detail": "HTTP 200, 14 KB in 47 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 147 ms"
+      "detail": "HTTP 200, 148 KB in 26 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 118 ms"
+      "detail": "HTTP 200, 156 KB in 17 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 68 ms"
+      "detail": "HTTP 200, 153 KB in 19 ms"
+    },
+    {
+      "name": "CIENA CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 5 KB in 32 ms"
+    },
+    {
+      "name": "CIENA CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+      "ok": true,
+      "detail": "HTTP 200, 444 KB in 81 ms"
     },
     {
       "name": "URANIUM ENERGY CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 67 ms"
+      "detail": "HTTP 200, 1 KB in 35 ms"
     },
     {
       "name": "URANIUM ENERGY CORP filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/0001437749-26-039288-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 60 ms"
+      "detail": "HTTP 200, 10 KB in 28 ms"
     },
     {
       "name": "URANIUM ENERGY CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/ex_1056496.htm",
       "ok": true,
-      "detail": "HTTP 200, 239 KB in 58 ms"
-    },
-    {
-      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/index.json",
-      "ok": true,
-      "detail": "HTTP 200, 1 KB in 52 ms"
-    },
-    {
-      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/fy27q1ex991earningsrelease.htm",
-      "ok": true,
-      "detail": "HTTP 200, 307 KB in 49 ms"
+      "detail": "HTTP 200, 239 KB in 61 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 177 ms"
+      "detail": "HTTP 200, 3,175 KB in 26 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 80 ms"
+      "detail": "HTTP 200, 4,447 KB in 67 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 124 ms"
+      "detail": "HTTP 200, 2,745 KB in 18 ms"
+    },
+    {
+      "name": "CIENA CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936395.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,686 KB in 275 ms"
     },
     {
       "name": "URANIUM ENERGY CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001334933.json",
       "ok": true,
-      "detail": "HTTP 200, 2,461 KB in 500 ms"
-    },
-    {
-      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000023197.json",
-      "ok": true,
-      "detail": "HTTP 200, 3,875 KB in 178 ms"
+      "detail": "HTTP 200, 2,461 KB in 33 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 219 ms"
+      "detail": "HTTP 200, 354 KB in 26 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -112,37 +112,37 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 483 ms"
+      "detail": "HTTP 200, 2,531 KB in 55 ms"
     },
     {
       "name": "STAR GROUP, L.P. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
       "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 121 ms"
+      "detail": "HTTP 200, 2,623 KB in 52 ms"
     },
     {
       "name": "Yext, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001614178.json",
       "ok": true,
-      "detail": "HTTP 200, 2,038 KB in 366 ms"
+      "detail": "HTTP 200, 2,038 KB in 24 ms"
     },
     {
       "name": "Broadcom Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
       "ok": true,
-      "detail": "HTTP 200, 2,296 KB in 156 ms"
+      "detail": "HTTP 200, 2,296 KB in 23 ms"
     },
     {
       "name": "OXFORD INDUSTRIES INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000075288.json",
       "ok": true,
-      "detail": "HTTP 200, 2,689 KB in 96 ms"
+      "detail": "HTTP 200, 2,689 KB in 20 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000023197.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000075288.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000936395.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001002590.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
@@ -158,7 +158,7 @@
     "www.sec.gov_Archives_edgar_data_1334933_000143774926039288_0001437749-26-039288-index.htm",
     "www.sec.gov_Archives_edgar_data_1334933_000143774926039288_ex_1056496.htm",
     "www.sec.gov_Archives_edgar_data_1334933_000143774926039288_index.json",
-    "www.sec.gov_Archives_edgar_data_23197_000002319726000134_fy27q1ex991earningsrelease.htm",
-    "www.sec.gov_Archives_edgar_data_23197_000002319726000134_index.json"
+    "www.sec.gov_Archives_edgar_data_936395_000162828026078279_ex9912026q4earningspressre.htm",
+    "www.sec.gov_Archives_edgar_data_936395_000162828026078279_index.json"
   ]
 }
