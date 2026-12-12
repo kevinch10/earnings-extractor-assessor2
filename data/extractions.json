@@ -3093,5 +3093,79 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/ex_1056496.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/0001437749-26-039288-index.htm",
     "saved_at": "2026-12-12T06:11:47+08:00"
+  },
+  {
+    "cik": "1490349",
+    "company": "PhenixFIN Corp",
+    "accession": "0001213900-26-128649",
+    "release_date": "2026-12-11",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 6.0,
+        "unit": "USD millions",
+        "quote": "Fourth quarter total investment income of $6.0 million"
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says the portfolio performed well in fiscal 2026 and net asset value per share grew to $86.04.",
+        "quote": "In fiscal year 2026, the portfolio performed well, with continued growth in NAV per share to $86.04."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO credits the platform companies, strong credit performance and accretive share repurchases for the results.",
+        "quote": "Performance was supported by solid contributions from our platform companies, strong credit performance, and accretive share repurchases."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The Board raised the share repurchase programme from $35 million to $45 million in December.",
+        "quote": "The Board of Directors, in December, approved an increase to the share repurchase program from $35 million to $45 million"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the portfolio performed well, with solid contributions and strong credit performance, and names no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1490349-0001213900-26-128649.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/ea031500701ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/0001213900-26-128649-index.htm",
+    "saved_at": "2026-12-13T06:11:55+08:00"
+  },
+  {
+    "cik": "1297937",
+    "company": "PARKS AMERICA, INC",
+    "accession": "0001493152-26-056399",
+    "release_date": "2026-12-11",
+    "period_end": "2026-09-27",
+    "period_label": "quarter ended 27 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 2.721497,
+        "unit": "USD millions",
+        "quote": "Total revenue | $ | 1,386,334 | $ | 808,495 | $ | 526,668 | $ | 2,721,497"
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/1297937-0001493152-26-056399.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/0001493152-26-056399-index.htm",
+    "saved_at": "2026-12-13T06:11:55+08:00"
   }
 ]
