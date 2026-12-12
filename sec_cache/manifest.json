@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T19:00:20+08:00",
+  "fetched_at": "2026-12-12T19:29:02+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,85 +16,85 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-11&enddt=2026-12-12",
       "ok": true,
-      "detail": "HTTP 200, 6 KB in 516 ms"
+      "detail": "HTTP 200, 6 KB in 107 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 152 ms"
+      "detail": "HTTP 200, 148 KB in 56 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 99 ms"
+      "detail": "HTTP 200, 156 KB in 55 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 89 ms"
+      "detail": "HTTP 200, 153 KB in 53 ms"
     },
     {
       "name": "PhenixFIN Corp filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 232 ms"
+      "detail": "HTTP 200, 1 KB in 25 ms"
     },
     {
       "name": "PhenixFIN Corp press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/ea031500701ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 72 KB in 92 ms"
+      "detail": "HTTP 200, 72 KB in 24 ms"
     },
     {
       "name": "PARKS AMERICA, INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 88 ms"
+      "detail": "HTTP 200, 1 KB in 22 ms"
     },
     {
       "name": "PARKS AMERICA, INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 88 KB in 96 ms"
+      "detail": "HTTP 200, 88 KB in 22 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 144 ms"
+      "detail": "HTTP 200, 3,175 KB in 83 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 147 ms"
+      "detail": "HTTP 200, 4,447 KB in 92 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 145 ms"
+      "detail": "HTTP 200, 2,745 KB in 86 ms"
     },
     {
       "name": "PhenixFIN Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001490349.json",
       "ok": true,
-      "detail": "HTTP 200, 792 KB in 117 ms"
+      "detail": "HTTP 200, 792 KB in 288 ms"
     },
     {
       "name": "PARKS AMERICA, INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001297937.json",
       "ok": true,
-      "detail": "HTTP 200, 1,617 KB in 238 ms"
+      "detail": "HTTP 200, 1,617 KB in 203 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 112 ms"
+      "detail": "HTTP 200, 354 KB in 107 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -106,31 +106,31 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 138 ms"
+      "detail": "HTTP 200, 2,531 KB in 78 ms"
     },
     {
       "name": "STAR GROUP, L.P. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
       "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 144 ms"
+      "detail": "HTTP 200, 2,623 KB in 241 ms"
     },
     {
       "name": "Yext, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001614178.json",
       "ok": true,
-      "detail": "HTTP 200, 2,038 KB in 138 ms"
+      "detail": "HTTP 200, 2,038 KB in 210 ms"
     },
     {
       "name": "Broadcom Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
       "ok": true,
-      "detail": "HTTP 200, 2,296 KB in 133 ms"
+      "detail": "HTTP 200, 2,296 KB in 90 ms"
     },
     {
       "name": "CIENA CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936395.json",
       "ok": true,
-      "detail": "HTTP 200, 3,780 KB in 151 ms"
+      "detail": "HTTP 200, 3,780 KB in 104 ms"
     }
   ],
   "files": [
