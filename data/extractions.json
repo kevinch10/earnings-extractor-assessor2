@@ -3167,5 +3167,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/0001493152-26-056399-index.htm",
     "saved_at": "2026-12-13T06:11:55+08:00"
+  },
+  {
+    "cik": "1357971",
+    "company": "Energy Services of America CORP",
+    "accession": "0001104659-26-136967",
+    "release_date": "2026-12-14",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 124.096377,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 124,096,377"
+      },
+      "operating_income": {
+        "value": 3.701091,
+        "unit": "USD millions",
+        "quote": "Income from operations | 3,701,091"
+      },
+      "net_income": {
+        "value": 1.840823,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 1,840,823"
+      },
+      "diluted_eps": {
+        "value": 0.1,
+        "unit": "USD per share",
+        "quote": "Earnings per share-diluted | $ | 0.10"
+      }
+    },
+    "guidance": {
+      "text": "Management is optimistic about the business in fiscal 2027.",
+      "quote": "We are optimistic about the outlook for the business in Fiscal 2027."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The President says fiscal 2026 brought double-digit revenue growth and much better net income and Adjusted EBITDA.",
+        "quote": "Fiscal 2026 was a year of progress for the Company highlighted by double-digit revenue growth and significantly improved net income and Adjusted EBITDA"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The President says year-end backlog rose 10% on the end of fiscal 2025, reflecting continued demand.",
+        "quote": "Our year-end backlog increased 10% compared to the end of fiscal 2025, reflecting the continued demand across our business."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management expects strong water and wastewater demand to continue and more activity in Gas Transmission next year.",
+        "quote": "Strong demand within the water and wastewater business line should continue as municipalities and private utility companies replace and upgrade their pipe systems"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The President describes the year as one of progress and says he is optimistic about fiscal 2027; the weaker fourth quarter is not discussed in his words."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1357971-0001104659-26-136967.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/tm2631863d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/0001104659-26-136967-index.htm",
+    "saved_at": "2026-12-16T06:11:43+08:00"
+  },
+  {
+    "cik": "779544",
+    "company": "ARK RESTAURANTS CORP",
+    "accession": "0000779544-26-000042",
+    "release_date": "2026-12-14",
+    "period_end": "2026-10-03",
+    "period_label": "quarter ended 3 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 37.495,
+        "unit": "USD millions",
+        "quote": "TOTAL REVENUES | $ | 37,495"
+      },
+      "operating_income": {
+        "value": -3.24,
+        "unit": "USD millions",
+        "quote": "OPERATING LOSS | (3,240)"
+      },
+      "net_income": {
+        "value": -3.508,
+        "unit": "USD millions",
+        "quote": "NET LOSS ATTRIBUTABLE TO ARK RESTAURANTS CORP. | $ | (3,508)"
+      },
+      "diluted_eps": {
+        "value": -0.97,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.97)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the quarter and the year were significantly affected by the Bryant Park litigation.",
+        "quote": "Our fourth quarter and fiscal year results were significantly affected by our ongoing litigation involving our Bryant Park operations"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says dispute-related fees exceeded $500,000 in the quarter and were about $2.1 million for the year.",
+        "quote": "Legal, consulting and public affairs fees related to the dispute exceeded $500,000 in the quarter and totaled approximately $2.1 million for the year."
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CEO says the Bryant Park Grill event business has suffered, hurting revenue and cash flow.",
+        "quote": "our event business at the Bryant Park Grill has suffered, which has impacted our revenue and cash flow."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says Las Vegas operations increased cash flow despite lower traffic on the Strip.",
+        "quote": "our operations at the New York-New York Hotel and Casino in Las Vegas continued to show increased cash flow despite lower customer traffic on the Las Vegas Strip"
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CEO dwells on litigation costs, a hurt event business and difficult D.C. and Florida markets, with a few bright spots in Las Vegas and NYC."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/779544-0000779544-26-000042.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/0000779544-26-000042-index.htm",
+    "saved_at": "2026-12-16T06:11:43+08:00"
   }
 ]
