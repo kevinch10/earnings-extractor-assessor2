@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-15T23:41:16+08:00",
+  "fetched_at": "2026-12-16T17:29:12+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-14",
-    "end": "2026-12-15",
+    "start": "2026-12-15",
+    "end": "2026-12-16",
     "first_run": false,
     "note": null
   },
@@ -14,126 +14,127 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-14&enddt=2026-12-15",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-15&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 15 KB in 234 ms"
+      "detail": "HTTP 200, 7 KB in 283 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 227 ms"
+      "detail": "HTTP 200, 148 KB in 78 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 173 ms"
+      "detail": "HTTP 200, 156 KB in 54 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 154 ms"
+      "detail": "HTTP 200, 153 KB in 121 ms"
     },
     {
-      "name": "Energy Services of America CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/index.json",
+      "name": "WORTHINGTON ENTERPRISES, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 204 ms"
+      "detail": "HTTP 200, 1 KB in 180 ms"
     },
     {
-      "name": "Energy Services of America CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/tm2631863d1_ex99-1.htm",
+      "name": "WORTHINGTON ENTERPRISES, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 72 KB in 208 ms"
+      "detail": "HTTP 200, 1,146 KB in 115 ms"
     },
     {
-      "name": "ARK RESTAURANTS CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/index.json",
+      "name": "Genasys Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 124 ms"
+      "detail": "HTTP 200, 1 KB in 33 ms"
     },
     {
-      "name": "ARK RESTAURANTS CORP filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/0000779544-26-000042-index.htm",
+      "name": "Genasys Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 148 ms"
-    },
-    {
-      "name": "ARK RESTAURANTS CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
-      "ok": true,
-      "detail": "HTTP 200, 130 KB in 299 ms"
+      "detail": "HTTP 200, 352 KB in 41 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 253 ms"
+      "detail": "HTTP 200, 3,175 KB in 198 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 252 ms"
+      "detail": "HTTP 200, 4,447 KB in 185 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 228 ms"
+      "detail": "HTTP 200, 2,745 KB in 171 ms"
     },
     {
-      "name": "Energy Services of America CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001357971.json",
+      "name": "WORTHINGTON ENTERPRISES, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 2,380 KB in 229 ms"
+      "detail": "HTTP 200, 3,975 KB in 348 ms"
     },
     {
-      "name": "ARK RESTAURANTS CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000779544.json",
+      "name": "Genasys Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000924383.json",
       "ok": true,
-      "detail": "HTTP 200, 2,429 KB in 274 ms"
+      "detail": "HTTP 200, 2,757 KB in 326 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 187 ms"
+      "detail": "HTTP 200, 354 KB in 208 ms"
     },
     {
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 498 ms"
+      "detail": "HTTP 200, 2,531 KB in 70 ms"
     },
     {
       "name": "STAR GROUP, L.P. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
       "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 230 ms"
+      "detail": "HTTP 200, 2,623 KB in 121 ms"
     },
     {
       "name": "Yext, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001614178.json",
       "ok": true,
-      "detail": "HTTP 200, 2,038 KB in 249 ms"
+      "detail": "HTTP 200, 2,038 KB in 290 ms"
     },
     {
       "name": "Broadcom Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
       "ok": true,
-      "detail": "HTTP 200, 2,296 KB in 222 ms"
+      "detail": "HTTP 200, 2,296 KB in 84 ms"
+    },
+    {
+      "name": "ARK RESTAURANTS CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000779544.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,481 KB in 98 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000108516.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000779544.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000924383.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001002590.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001357971.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001614178.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001730168.json",
@@ -142,10 +143,9 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1357971_000110465926136967_index.json",
-    "www.sec.gov_Archives_edgar_data_1357971_000110465926136967_tm2631863d1_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_779544_000077954426000042_0000779544-26-000042-index.htm",
-    "www.sec.gov_Archives_edgar_data_779544_000077954426000042_a20268-kearningsreleaseex.htm",
-    "www.sec.gov_Archives_edgar_data_779544_000077954426000042_index.json"
+    "www.sec.gov_Archives_edgar_data_108516_000119312526497549_index.json",
+    "www.sec.gov_Archives_edgar_data_108516_000119312526497549_wor-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_924383_000119312526497524_gnss-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_924383_000119312526497524_index.json"
   ]
 }
