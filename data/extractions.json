@@ -3296,5 +3296,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/0000779544-26-000042-index.htm",
     "saved_at": "2026-12-16T06:11:43+08:00"
+  },
+  {
+    "cik": "108516",
+    "company": "WORTHINGTON ENTERPRISES, INC.",
+    "accession": "0001193125-26-497549",
+    "release_date": "2026-12-15",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 381.061,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 381,061 | $ | 327,452"
+      },
+      "operating_income": {
+        "value": 20.38,
+        "unit": "USD millions",
+        "quote": "Operating income | 20,380 | 12,264"
+      },
+      "net_income": {
+        "value": 42.563,
+        "unit": "USD millions",
+        "quote": "Net earnings attributable to controlling interest | $ | 42,563 | $ | 27,328"
+      },
+      "diluted_eps": {
+        "value": 0.87,
+        "unit": "USD per share",
+        "quote": "EPS – diluted | 0.87 | 0.55"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company delivered double-digit organic growth and meaningful earnings improvement in the quarter.",
+        "quote": "We generated double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA increasing by 33%."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says sales grew in both segments, with strong earnings growth in Trade & Specialty Solutions and more from WAVE and ClarkDietrich.",
+        "quote": "Our results reflect healthy sales growth across both segments, strong earnings growth within Trade & Specialty Solutions and improved contributions from WAVE and ClarkDietrich."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO sees attractive growth opportunities across the company's end markets, including liquid cooling for data centres.",
+        "quote": "We believe there are attractive growth opportunities across our end markets"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the teams delivered again, cites double-digit organic growth and sees attractive growth opportunities ahead."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/108516-0001193125-26-497549.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
+    "saved_at": "2026-12-17T06:11:40+08:00"
+  },
+  {
+    "cik": "924383",
+    "company": "Genasys Inc.",
+    "accession": "0001193125-26-497524",
+    "release_date": "2026-12-15",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 21.384,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 21,384 | $ | 17,027"
+      },
+      "operating_income": {
+        "value": 6.771,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 6,771 | 1,311"
+      },
+      "net_income": {
+        "value": 6.272,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 6,272 | $ | (1,408 | )"
+      },
+      "diluted_eps": {
+        "value": 0.14,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per common share - diluted | $ | 0.14"
+      }
+    },
+    "guidance": {
+      "text": "Management expects fiscal 2027 to be another solid year, with record revenue and adjusted EBITDA.",
+      "quote": "our backlog, the orders we've received since year end, and a robust pipeline give us confidence in delivering record revenue and adjusted EBITDA"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2026 revenue grew 50% to a record $61.2 million, with the first full year of positive operating income since fiscal 2021.",
+        "quote": "Revenue grew 50% to a record $61.2 million, and we delivered our first full year of positive operating income since fiscal 2021."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says two years of cost discipline now show in the margins.",
+        "quote": "Two years of disciplined cost management are now evident in our margins"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects fiscal 2027 to be another solid year, while the company keeps working with PREPA on payments it is owed.",
+        "quote": "While we continue to work with PREPA with respect to the payments we are owed under our Puerto Rico program"
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO expects the software business to keep progressing towards breakeven.",
+        "quote": "We also expect our software business to continue its progress toward breakeven"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a turning point and expects record revenue, while noting payments still owed under the Puerto Rico program."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/924383-0001193125-26-497524.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
+    "saved_at": "2026-12-17T06:11:40+08:00"
   }
 ]
