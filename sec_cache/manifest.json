@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T09:45:49+08:00",
+  "fetched_at": "2026-12-17T09:54:36+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,121 +16,121 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 177 ms"
+      "detail": "HTTP 200, 10 KB in 138 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 193 ms"
+      "detail": "HTTP 200, 149 KB in 60 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 181 ms"
+      "detail": "HTTP 200, 156 KB in 25 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 176 ms"
+      "detail": "HTTP 200, 153 KB in 22 ms"
     },
     {
       "name": "SideChannel, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 169 ms"
+      "detail": "HTTP 200, 1 KB in 116 ms"
     },
     {
       "name": "SideChannel, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 62 KB in 265 ms"
+      "detail": "HTTP 200, 62 KB in 25 ms"
     },
     {
       "name": "ABM INDUSTRIES INC /DE/ filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 124 ms"
+      "detail": "HTTP 200, 1 KB in 37 ms"
     },
     {
       "name": "ABM INDUSTRIES INC /DE/ press release",
       "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 591 KB in 199 ms"
+      "detail": "HTTP 200, 591 KB in 50 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 259 ms"
+      "detail": "HTTP 200, 3,175 KB in 64 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 280 ms"
+      "detail": "HTTP 200, 4,447 KB in 32 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 267 ms"
+      "detail": "HTTP 200, 2,745 KB in 26 ms"
     },
     {
       "name": "SideChannel, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022505.json",
       "ok": true,
-      "detail": "HTTP 200, 1,582 KB in 286 ms"
+      "detail": "HTTP 200, 1,582 KB in 230 ms"
     },
     {
       "name": "ABM INDUSTRIES INC /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000771497.json",
       "ok": true,
-      "detail": "HTTP 200, 3,405 KB in 491 ms"
+      "detail": "HTTP 200, 3,405 KB in 187 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 279 ms"
+      "detail": "HTTP 200, 354 KB in 723 ms"
     },
     {
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 349 ms"
+      "detail": "HTTP 200, 2,531 KB in 37 ms"
     },
     {
       "name": "STAR GROUP, L.P. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
       "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 267 ms"
+      "detail": "HTTP 200, 2,623 KB in 87 ms"
     },
     {
       "name": "Yext, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001614178.json",
       "ok": true,
-      "detail": "HTTP 200, 2,038 KB in 378 ms"
+      "detail": "HTTP 200, 2,038 KB in 148 ms"
     },
     {
       "name": "Broadcom Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
       "ok": true,
-      "detail": "HTTP 200, 2,379 KB in 255 ms"
+      "detail": "HTTP 200, 2,379 KB in 78 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 334 ms"
+      "detail": "HTTP 200, 3,975 KB in 5891 ms"
     },
     {
       "name": "Genasys Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000924383.json",
       "ok": true,
-      "detail": "HTTP 200, 2,757 KB in 435 ms"
+      "detail": "HTTP 200, 2,757 KB in 300 ms"
     }
   ],
   "files": [
