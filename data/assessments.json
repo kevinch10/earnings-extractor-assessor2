@@ -54008,5 +54008,640 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-12-21T06:37:59+08:00"
+  },
+  {
+    "accession": "0001213900-26-126483",
+    "cik": "1851484",
+    "company": "CITIUS ONCOLOGY, INC.",
+    "period_end": "2026-11-30",
+    "period_label": "two months ended 30 November 2026 (unit sales update)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the watcher left it empty, rightly: the unit sales update gives no revenue in dollars. No 10-Q was found for this period, and the SEC could not be read today."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the watcher left it empty, rightly: the unit sales update gives no operating income. No 10-Q was found for this period, and the SEC could not be read today."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the watcher left it empty, rightly: the unit sales update gives no net income. No 10-Q was found for this period, and the SEC could not be read today."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the watcher left it empty, rightly: the unit sales update gives no EPS. No 10-Q was found for this period, and the SEC could not be read today."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "Nothing extracted is wrong: the release gives none of the four figures, so none was given, and the three claim quotes are all in the release. The check against a filing is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "The release gives no revenue, profit or EPS in dollars, and no guidance, so the four empty figures are no fault."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "Usable: the claims carry the 576 against 384 unit figures. The 960 against 792 units and the vial orders (421 against 355) are only in the release, so the analyst may open it for them."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Release's own figures: wholesaler purchases 576 units in November against 384 in October (+50%); vial orders 421 against 355 (+19%). October's rise on September is not shown month by month. The fundamentals cannot test it."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Release's own figures: 960 units in the first two months of the quarter against 792 units in the whole quarter ended 30 September 2026. The fundamentals cannot test it."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Release's own figures: 576 units in November against 384 in October, a 50% rise, as claimed. The fundamentals cannot test unit sales."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Positive fits the release's unit figures: 576 units in November (+50% on October) and 960 quarter-to-date against 792 in the prior quarter. The figures are preliminary and unaudited, and no dollar figures are given."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says institutional vial orders and wholesaler purchases of LYMPHIR rose for the second month in a row this quarter.",
+        "quote": "For the second consecutive month this quarter, institutional vial orders and wholesaler purchases of LYMPHIR have risen, which we believe reflects growing underlying demand",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says unit sales in the fiscal first quarter so far have already passed the whole fiscal fourth quarter of 2026.",
+        "quote": "with one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The company says 576 units were bought by wholesalers in November, 50% more than the 384 units in October.",
+        "quote": "576 units in November 2026, the highest monthly total since the initial launch stocking period in December 2025 and a 50% increase over the 384 units purchased in October 2026",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of growing underlying demand and the highest monthly wholesaler unit sales since the launch stocking period."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-22T06:37:43+08:00"
+  },
+  {
+    "accession": "0001193125-26-497549",
+    "cik": "108516",
+    "company": "WORTHINGTON ENTERPRISES, INC.",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the quote 'Net sales | $ | 381,061' holds 381.061 million, as extracted, but the filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was 22 hours old."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the quote 'Operating income | 20,380' holds 20.38 million, as extracted, but the filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was 22 hours old."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the quote 'Net earnings attributable to controlling interest | $ | 42,563' holds 42.563 million, as extracted, but the filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was 22 hours old."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the quote 'EPS – diluted | 0.87' holds diluted EPS of $0.87, as extracted, but the filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was 22 hours old."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (381,061; 20,380; 42,563; $0.87). The 10-Q check is still to come; the SEC could not be read today."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there. The release gives no numerical guidance, only a qualitative outlook, so none is missing."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: four figures whose quotes also show the year-ago numbers (for example EPS $0.87 against $0.55), three quoted claims and the tone."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "381.061 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "20.38 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "42.563 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "0.87 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Release tables: net sales 381,061 against 327,452 a year ago (+16.4%), or +10.2% without acquisitions. Operating income 20,380 against 12,264 (+66.2%); adjusted EBITDA 80.3 against 60.5 million (+33%)."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Release tables: Building Performance Solutions sales +17.7%, Trade & Specialty Solutions +14.0% with adjusted EBITDA 23,941 against 15,288; WAVE up $3.3 million and ClarkDietrich up $4.7 million."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "An outlook, consistent with the latest trend in the release tables: net sales +16.4% on a year ago, operating income 20,380 against 12,264, operating margin 5.3% against 3.7%."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Positive fits the release tables: net sales +16.4%, operating income +66.2%, diluted EPS $0.87 against $0.55. Operating cash flow fell, to $41.2 million from $51.5 million."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 381.061,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 20.38,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 42.563,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.87,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 5.348225087321977,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 11.169602767011057,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company delivered double-digit organic growth and meaningful earnings improvement in the quarter.",
+        "quote": "We generated double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA increasing by 33%.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says sales grew in both segments, with strong earnings growth in Trade & Specialty Solutions and more from WAVE and ClarkDietrich.",
+        "quote": "Our results reflect healthy sales growth across both segments, strong earnings growth within Trade & Specialty Solutions and improved contributions from WAVE and ClarkDietrich.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO sees attractive growth opportunities across the company's end markets, including liquid cooling for data centres.",
+        "quote": "We believe there are attractive growth opportunities across our end markets",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO says the teams delivered again, cites double-digit organic growth and sees attractive growth opportunities ahead."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-22T06:37:43+08:00"
+  },
+  {
+    "accession": "0001193125-26-497524",
+    "cik": "924383",
+    "company": "Genasys Inc.",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the quote 'Revenues | $ | 21,384' holds 21.384 million, as extracted, but the filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was 22 hours old."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the quote 'Income (loss) from operations | 6,771' holds 6.771 million, as extracted, but the filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was 22 hours old."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the quote 'Net income (loss) | $ | 6,272' holds 6.272 million, as extracted, but the filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was 22 hours old."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "Recheck: the quote 'Net income (loss) per common share - diluted | $ | 0.14' holds $0.14, as extracted, but the filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was 22 hours old."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (21,384; 6,771; 6,272; $0.14). The filed check is still to come; this quarter ends the fiscal year, so the filing is a 10-K."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there, and the fiscal 2027 guidance (record revenue and adjusted EBITDA) is given with its quote."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "Usable, but the extract does not flag cash of only $5.6 million, the liquidity strain from PREPA payment delays, or the fall in 12-month backlog to $46.2 million."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "21.384 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "6.771 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "6.272 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "0.14 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Release table, full year: revenue 61,249 against 40,757 thousand (+50.3%); operating income 3,665 against a loss of 16,810. The release has no figures before fiscal 2025, so 'record' and 'since fiscal 2021' are untested."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Release tables: Q4 operating margin 31.7% against 7.7% a year ago, gross margin 64.5% against 50.3%, operating expenses down 3%. The release credits the gross margin rise mainly to mix and Puerto Rico timing, not cost."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "An outlook, consistent with the latest trend: Q4 revenue +25.6% and operating income 6,771 against 1,311. But 12-month backlog fell to $46.2 million and the release says PREPA payment delays have hurt short-term liquidity."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "The release gives software revenue (+21% to $2.6 million in Q4) but no software profit or loss, so progress towards breakeven cannot be tested."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Positive fits the release tables: Q4 operating income 6,771 against 1,311, net income 6,272 against a 1,408 loss, full-year revenue +50.3%. The release also gives cash of only $5.6 million and a lower backlog."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 21.384,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 6.771,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 6.272,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.14,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 31.663860830527497,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 29.330340441451554,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2026 revenue grew 50% to a record $61.2 million, with the first full year of positive operating income since fiscal 2021.",
+        "quote": "Revenue grew 50% to a record $61.2 million, and we delivered our first full year of positive operating income since fiscal 2021.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says two years of cost discipline now show in the margins.",
+        "quote": "Two years of disciplined cost management are now evident in our margins",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects fiscal 2027 to be another solid year, while the company keeps working with PREPA on payments it is owed.",
+        "quote": "While we continue to work with PREPA with respect to the payments we are owed under our Puerto Rico program",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO expects the software business to keep progressing towards breakeven.",
+        "quote": "We also expect our software business to continue its progress toward breakeven",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a turning point and expects record revenue, while noting payments still owed under the Puerto Rico program."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-22T06:37:43+08:00"
   }
 ]
