@@ -3425,5 +3425,132 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
     "saved_at": "2026-12-17T06:11:40+08:00"
+  },
+  {
+    "cik": "1013237",
+    "company": "FACTSET RESEARCH SYSTEMS INC",
+    "accession": "0001628280-26-079909",
+    "release_date": "2026-12-17",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 643.756,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 643,756"
+      },
+      "operating_income": {
+        "value": 220.666,
+        "unit": "USD millions",
+        "quote": "Operating income | $ | 220,666"
+      },
+      "net_income": {
+        "value": 168.848,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 168,848"
+      },
+      "diluted_eps": {
+        "value": 4.76,
+        "unit": "USD per share",
+        "quote": "Diluted EPS | $ | 4.76"
+      }
+    },
+    "guidance": {
+      "text": "FactSet reaffirms its fiscal 2027 outlook, with revenues of $2,600 million to $2,625 million.",
+      "quote": "Revenues | $2,600 – $2,625 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "margins",
+        "claim": "The CEO says fiscal 2027 started strongly, with robust organic ASV growth and margin expansion.",
+        "quote": "We are pleased with our strong start to fiscal 2027, highlighted by robust organic ASV growth, margin expansion, and continued progress against the strategy we outlined at Investor Day."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "GAAP revenues for the quarter grew 5.9% year over year, and organic revenues grew 6.1%.",
+        "quote": "Q1 GAAP revenues grew 5.9% year over year to $643.8 million, with organic revenues up 6.1%."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "GAAP diluted EPS rose to $4.76 from $4.06, mainly because of revenue growth and a lower share count.",
+        "quote": "GAAP diluted EPS was $4.76 compared with $4.06 for the same period in fiscal 2026, mainly driven by growth in revenues and a lower share count, partially offset by higher operating expenses."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says execution and client relationships position the company well to deliver its long-term growth strategy.",
+        "quote": "Our disciplined execution and deep client relationships position us well to deliver on our long-term growth strategy."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO is \"pleased\" with a \"strong start\" to fiscal 2027 and says demand \"remains strong\"."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1013237-0001628280-26-079909.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/fdsq12027earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm",
+    "saved_at": "2026-12-23T06:11:40+08:00"
+  },
+  {
+    "cik": "876167",
+    "company": "PROGRESS SOFTWARE CORP /MA",
+    "accession": "0000876167-26-000145",
+    "release_date": "2026-12-17",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 288,
+        "unit": "USD millions",
+        "quote": "Fourth quarter revenue is expected to be approximately $288 million"
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": {
+        "value": -0.74,
+        "unit": "USD per share",
+        "quote": "GAAP diluted earnings per share | $ | (0.74)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says fourth quarter revenue is estimated to fall short of expectations.",
+        "quote": "Although we are disappointed that our fourth quarter revenue is estimated to fall short of expectations"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO expects non-GAAP operating margin, non-GAAP earnings per share and free cash flow above prior guidance.",
+        "quote": "we expect to deliver non-GAAP operating margin, non-GAAP earnings per share and free cash flow above our prior guidance for the fourth quarter and fiscal year"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "GAAP earnings per share are expected to be below prior guidance, primarily because of certain fourth quarter charges.",
+        "quote": "GAAP earnings per share for the fiscal fourth quarter and for fiscal 2026 are also expected to be below our prior guidance, primarily due to certain charges in the fourth quarter."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says customers took longer to buy and looked harder at spending, and that the company can address this.",
+        "quote": "While we saw some lengthened sales cycles and increased scrutiny of spending by customers in Q4, we are well equipped to address these challenges"
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CFO is \"disappointed\" by the revenue shortfall and the CEO cites \"lengthened sales cycles\", though both point to strengths."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/876167-0000876167-26-000145.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/exhibit991-q42026earningsp.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/0000876167-26-000145-index.htm",
+    "saved_at": "2026-12-23T06:11:40+08:00"
   }
 ]
