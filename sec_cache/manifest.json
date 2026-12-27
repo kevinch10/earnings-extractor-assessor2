@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T08:38:45+08:00",
+  "fetched_at": "2026-12-27T09:01:05+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,103 +16,103 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-26",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 813 ms"
+      "detail": "HTTP 200, 16 KB in 749 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 110 ms"
+      "detail": "HTTP 200, 148 KB in 115 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 58 ms"
+      "detail": "HTTP 200, 156 KB in 47 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 76 ms"
+      "detail": "HTTP 200, 153 KB in 64 ms"
     },
     {
       "name": "Serapha Bio, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 106 ms"
+      "detail": "HTTP 200, 2 KB in 133 ms"
     },
     {
       "name": "Serapha Bio, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 14 KB in 363 ms"
+      "detail": "HTTP 200, 14 KB in 115 ms"
     },
     {
       "name": "SRX Global Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 89 ms"
+      "detail": "HTTP 200, 2 KB in 65 ms"
     },
     {
       "name": "SRX Global Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 161 KB in 61 ms"
+      "detail": "HTTP 200, 161 KB in 76 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 111 ms"
+      "detail": "HTTP 200, 3,175 KB in 94 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 213 ms"
+      "detail": "HTTP 200, 4,447 KB in 82 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 111 ms"
+      "detail": "HTTP 200, 2,745 KB in 63 ms"
     },
     {
       "name": "Serapha Bio, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001782303.json",
       "ok": true,
-      "detail": "HTTP 200, 575 KB in 108 ms"
+      "detail": "HTTP 200, 575 KB in 224 ms"
     },
     {
       "name": "SRX Global Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001471727.json",
       "ok": true,
-      "detail": "HTTP 200, 2,521 KB in 311 ms"
+      "detail": "HTTP 200, 2,521 KB in 300 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 395 KB in 238 ms"
+      "detail": "HTTP 200, 395 KB in 252 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 560 ms"
+      "detail": "HTTP 200, 3,975 KB in 130 ms"
     },
     {
       "name": "FACTSET RESEARCH SYSTEMS INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001013237.json",
       "ok": true,
-      "detail": "HTTP 200, 3,840 KB in 119 ms"
+      "detail": "HTTP 200, 3,840 KB in 283 ms"
     },
     {
       "name": "PROGRESS SOFTWARE CORP /MA company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000876167.json",
       "ok": true,
-      "detail": "HTTP 200, 3,751 KB in 305 ms"
+      "detail": "HTTP 200, 3,751 KB in 79 ms"
     }
   ],
   "files": [
