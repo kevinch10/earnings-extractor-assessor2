@@ -1,0 +1,306 @@
+Company: AFLAC INC (CIK 4977)
+Accession: 0001628280-26-080871
+Results released: 2026-12-22
+Press release: https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/ex991-historicalresultsfin.htm
+Filing: https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/0001628280-26-080871-index.htm
+Saved: 2026-12-30T06:11:36+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex991-historicalresultsfin.htm EX-99.1
+Historical Results Financial Supplement (Aflac Re)
+Third Quarter 2026
+Effective beginning with the fourth quarter of 2026, Aflac Incorporated (the "Company") realigned its reportable segments to reflect how it manages its operations and evaluates its business performance. As previously announced on December 3, 2026, Aflac Re is now reported as a separate reportable segment, having previously been included within Corporate and other. The Company is now organized into the following three reportable segments: Aflac Japan, Aflac U.S., and Aflac Re. The Parent Company, other business units that are not individually reportable, other business activities not included in the reportable segments and intercompany eliminations are included in Corporate and other. This realignment did not impact the Company's previously reported consolidated financial position, results of operations, or cash flows.
+This retrospectively revised historical results financial supplement reflects select information through the third quarter of 2026, updated to conform to the current reportable segment structure, providing investors with a consistent basis for comparison.
+Please note that amounts throughout this presentation may not sum precisely due to rounding. Non-U.S. GAAP financial measures referenced herein are defined and reconciled to the most directly comparable U.S. GAAP measures in the appendix at the back of this document.
+Aflac Incorporated: | Page
+Statements of Earnings | 2
+Summary of Adjusted Results by Business Segment | 3
+Investment Results | 4
+Aflac Re:
+Statement of Pretax Adjusted Earnings | 5
+Balance Sheets | 6
+Quarterly Pretax Adjusted Earnings | 7
+Operating Ratios | 8
+Corporate and Other:
+Statement of Pretax Adjusted Earnings | 9
+Non-U.S. GAAP Financial Measures | 10
+For more information, contact:
+David Young
+Phone. 706.596.3264
+Aflacir@aflac.com
+investors.aflac.com
+Aflac Incorporated and Subsidiaries
+Consolidated Statements of Earnings - U.S. GAAP
+(In Millions, except per-share data)
+Years Ended December 31, | 3 Months Ended September 30, | 9 Months Ended September 30,
+2024 | 2025 | 2025 | 2026 | % Change | 2025 | 2026 | % Change
+Revenues:
+Net earned premiums:
+Gross premiums | $ | 13,562 | $ | 13,760 | $ | 3,413 | $ | 3,421 | $ | 10,371 | $ | 10,206
+Assumed (ceded) | (122) | (212) | (41) | (117) | (148) | (340)
+1 | Total net earned premiums (1) | 13,440 | 13,548 | 3,372 | 3,304 | (2.0) | % | 10,223 | 9,866 | (3.5) | %
+Net investment income | 4,116 | 4,076 | 1,067 | 1,003 | (6.0) | 3,103 | 2,943 | (5.2)
+Net investment gains (losses) | 1,271 | (572) | 275 | (1,072) | (1,109) | (1,176)
+Other income | 100 | 112 | 26 | 36 | 81 | 101
+Total revenues | 18,927 | 17,164 | 4,740 | 3,271 | (31.0) | 12,298 | 11,734 | (4.6)
+Benefits and Claims:
+Benefits and claims, net:
+Incurred claims -direct | 8,281 | 8,901 | 2,216 | 2,259 | 6,739 | 6,833
+Incurred claims -assumed (ceded) | (95) | (189) | (40) | (74) | (135) | (198)
+2 | Increase in FPB -direct (2) | (184) | (727) | (165) | (281) | (560) | (883)
+Increase in FPB -assumed (ceded) (2) | 5 | 2 | 5 | (12) | 5 | (48)
+Total net benefits and claims, excluding reserve remeasurement | 8,008 | 7,987 | 2,016 | 1,892 | 6,049 | 5,704
+Reserve remeasurement (gain) loss | (558) | (694) | (580) | (453) | (658) | (581)
+Total net benefits and claims | 7,450 | 7,293 | 1,436 | 1,439 | 0.2 | 5,391 | 5,123 | (5.0)
+Acquisition and operating expenses:
+3 | Amortization of DAC (3) | 851 | 874 | 218 | 220 | 655 | 659
+Insurance commissions | 998 | 991 | 254 | 237 | 745 | 713
+Insurance expenses | 3,014 | 3,253 | 781 | 805 | 2,387 | 2,325
+Interest expense | 197 | 220 | 57 | 70 | 159 | 194
+Total acquisition and operating expenses | 5,060 | 5,338 | 1,310 | 1,332 | 1.7 | 3,946 | 3,891 | (1.4)
+Total benefits and expenses | 12,510 | 12,631 | 2,746 | 2,771 | 0.9 | 9,337 | 9,014 | (3.5)
+Pretax earnings | 6,417 | 4,533 | 1,994 | 500 | 2,961 | 2,720
+Income tax expense (benefit) | 974 | 887 | 355 | 197 | 694 | 573
+Net earnings | $ | 5,443 | $ | 3,646 | $ | 1,639 | $ | 303 | (81.5) | % | $ | 2,267 | $ | 2,147 | (5.3) | %
+(1) Includes a gain (loss) of $52 and $(55) for the three-month periods ended September 30, 2026 and 2025, respectively, related to remeasurement of the deferred profit liability for limited- payment contracts.
+(2) Future policy benefits
+(3) Deferred acquisition costs
+2
+Aflac Incorporated and Subsidiaries
+Summary of Adjusted Results by Business Segment
+(In Millions, except per-share data)
+Years Ended December 31, | 3 Months Ended September 30, | 9 Months Ended September 30,
+2024 | 2025 | 2025 | 2026 | % Change | 2025 | 2026 | % Change
+Aflac Japan | $ | 3,494 | $ | 3,440 | $ | 1,216 | $ | 961 | (21.0) | % | $ | 2,728 | $ | 2,461 | (9.8) | %
+Aflac U.S. | 1,419 | 1,421 | 375 | 493 | 31.5 | 1,121 | 1,226 | 9.4
+Aflac Re | 123 | 195 | 75 | 130 | 73.3 | % | 151 | 224 | 48.3 | %
+1 | Corporate and other (1) | (91) | (94) | (6) | (58) | (19) | (162)
+Pretax adjusted earnings | 4,945 | 4,962 | 1,660 | 1,526 | (8.1) | 3,981 | 3,749 | (5.8)
+Income taxes (1) | 873 | 954 | 333 | 312 | (6.3) | 791 | 751 | (5.1)
+2 | Adjusted earnings (2) | 4,072 | 4,008 | 1,327 | 1,214 | (8.5) | 3,190 | 2,998 | (6.0)
+Reconciling items:
+Adjusted net investment gains (losses) (2) | 1,495 | (375) | 335 | (1,026) | (966) | (1,029)
+Other and non-recurring income (loss) | (23) | (54) | (1) | — | (54) | —
+Income tax benefit (expense) on items excluded from adjusted earnings | (101) | 67 | (22) | 166 | 97 | 229
+Tax valuation allowance expense | — | — | — | (51) | — | (51)
+Net earnings | $ | 5,443 | $ | 3,646 | $ | 1,639 | $ | 303 | (81.5) | % | $ | 2,267 | $ | 2,147 | (5.3) | %
+Effective Tax rate | 15.2 | % | 19.6 | % | 17.8 | % | 39.6 | % | 23.4 | % | 21.1 | %
+Earnings per share of common stock:
+Net earnings (basic) | $ | 9.68 | $ | 6.84 | $ | 3.09 | $ | 0.61 | (80.3) | $ | 4.22 | $ | 4.25 | 0.7 | %
+Net earnings (diluted) | 9.63 | 6.82 | 3.08 | 0.61 | (80.2) | 4.21 | 4.24 | 0.7
+Adjusted earnings (basic) (2) | $ | 7.24 | $ | 7.52 | $ | 2.50 | $ | 2.44 | (2.4) | % | $ | 5.94 | $ | 5.94 | — | %
+Adjusted earnings (diluted) (2) | 7.21 | 7.49 | 2.49 | 2.43 | (2.4) | 5.92 | 5.92 | —
+(1) The change in value of federal historic rehabilitation and solar investments in partnerships of $4 and $6 for the three-month periods and $15 and $22 for the nine-month periods ended September 30, 2026, and 2025, respectively, is included as a reduction to net investment income. Tax credits on these investments of $5 and $7 for the three-month periods and $16 and $24 for the nine-month periods ended September 30, 2026, and 2025, respectively, have been recorded as an income tax benefit in the consolidated statement of earnings.
+(2) See non-U.S. GAAP financial measures for definition of adjusted earnings and adjusted net investment gains (losses).
+3
+Aflac Incorporated and Subsidiaries
+Supplemental Investment Data by Segment
+December 31, | 3 Months Ended September 30, | 9 Months Ended September 30,
+2024 | 2025 | 2025 | 2026 | 2025 | 2026
+Aflac Japan:
+1 | Invested assets (in millions) (1) | ¥ | 11,881,515 | ¥ | 11,994,018 | ¥ | 12,137,749 | ¥ | 11,828,589 | ¥ | 12,137,749 | ¥ | 11,828,589
+2 | Return on average invested assets (2) | 3.33 | % | 3.22 | % | 3.24 | % | 3.36 | % | 3.20 | % | 3.28 | %
+3 | Portfolio book yield at end of period (4) | 3.22 | % | 3.26 | % | 3.28 | % | 3.51 | % | 3.28 | % | 3.51 | %
+Total purchases for period (in millions) (4) | ¥ | 735,141 | ¥ | 1,744,625 | ¥ | 213,397 | ¥ | 324,170 | ¥ | 1,566,406 | ¥ | 1,365,421
+4 | New money yield (4)(5) | 6.11 | % | 4.17 | % | 4.66 | % | 4.47 | % | 3.96 | % | 4.45 | %
+Aflac U.S.:
+Invested assets (in millions) (1) | $ | 17,341 | $ | 17,373 | $ | 17,648 | $ | 17,770 | $ | 17,648 | $ | 17,770
+Return on average invested assets (3) | 5.00 | % | 4.94 | % | 5.07 | % | 5.09 | % | 4.96 | % | 5.06 | %
+Portfolio book yield at end of period (4) | 5.58 | % | 5.47 | % | 5.55 | % | 5.51 | % | 5.55 | % | 5.51 | %
+Total purchases for period (in millions) (4) | $ | 934 | $ | 1,156 | $ | 155 | $ | 527 | $ | 974 | $ | 1,898
+New money yield (4)(5) | 6.90 | % | 6.73 | % | 6.62 | % | 6.28 | % | 6.73 | % | 6.29 | %
+Aflac Re:
+Invested assets (in millions) (1) | $ | 5,826 | $ | 5,756 | $ | 5,730 | $ | 7,965 | $ | 5,730 | $ | 7,965
+Return on average invested assets (3) | 3.59 | % | 3.86 | % | 3.90 | % | 3.44 | % | 3.90 | % | 3.46 | %
+Portfolio book yield at end of period (4) | 4.00 | % | 3.96 | % | 3.97 | % | 3.76 | % | 3.97 | % | 3.76 | %
+5 | Total purchases for period (in millions) (4)(6) | $ | 744 | $ | 91 | $ | 36 | $ | 144 | $ | 63 | $ | 1,962
+6 | New money yield (4)(5)(6) | 2.23 | % | 2.36 | % | 2.27 | % | 5.04 | % | 2.30 | % | 4.32 | %
+(1) Invested assets, including cash and short term investments, are stated at amortized cost; except for equities, which are at fair value.
+(2) Net of investment expenses and amortized hedge costs, year-to-date number reflected on a quarterly average basis.
+(3) Net of investment expenses, year-to-date number reflected on a quarterly average basis.
+(4) Includes fixed maturity securities, commercial mortgage and other loans, equity securities, and excludes alternative investments in limited partnerships, and any impacts from hedging activities.
+(5) Reported on a gross yield basis; excludes investment expenses, external management fees, and amortized hedge costs.
+(6) Excludes invested assets transferred from Aflac Japan to Aflac Re in connection with internal reinsurance transactions.
+4
+Aflac Re
+Statements of Pretax Adjusted Earnings
+(Before Management Fee)
+(In Millions)
+Years Ended December 31, | 3 Months Ended September 30, | 9 Months Ended September 30,
+2024 | 2025 | 2025 | 2026 | % Change | 2025 | 2026 | % Change
+Revenues:
+Total net earned premiums | $ | 575 | $ | 685 | $ | 173 | $ | 230 | 32.9 | % | $ | 523 | $ | 540 | 3.3 | %
+Net investment income | 178 | 224 | 56 | 62 | 10.7 | % | 169 | 178 | 5.3 | %
+1 | Amortized hedge costs (1) | (95) | (95) | (23) | (14) | (39.1) | (74) | (50) | (32.4)
+Adjusted net investment income | 83 | 129 | 33 | 48 | 45.5 | 95 | 128 | 34.7
+Total adjusted revenues | 658 | 814 | 206 | 278 | 35.0 | 618 | 668 | 8.1
+Benefits and claims:
+Total benefits and claims, net, excluding reserve remeasurement | 362 | 447 | 111 | 154 | 343 | 357
+Reserve remeasurement (gain) loss | 9 | (31) | (31) | (76) | (31) | (77)
+Total benefits and claims, net | 371 | 416 | 80 | 78 | (2.5) | 312 | 280 | (10.3)
+Adjusted expenses:
+Insurance and other adjusted expenses | 164 | 203 | 51 | 70 | 37.3 | 155 | 164 | 5.8
+Total adjusted expenses | 164 | 203 | 51 | 70 | 155 | 164
+Total benefits and adjusted expenses | 535 | 619 | 131 | 148 | 13.0 | 467 | 444 | (4.9)
+Pretax adjusted earnings | $ | 123 | $ | 195 | $ | 75 | $ | 130 | 73.3 | % | $ | 151 | $ | 224 | 48.3 | %
+(1) See non-U.S. GAAP financial measures for the definition of amortized hedge cost/income.
+5
+Aflac Re
+Balance Sheets
+(In Millions)
+December 31, | September 30,
+2024 | 2025 | 2025 | 2026
+Assets:
+Investments and cash | $ | 5,436 | $ | 5,152 | $ | 5,304 | $ | 6,821
+Receivables, net of allowance for credit losses | 14 | 5 | 6 | 66
+Accrued investment income | 47 | 45 | 44 | 50
+Other assets (1) | 900 | 789 | 682 | 1,846
+Total assets | $ | 6,397 | $ | 5,991 | $ | 6,036 | $ | 8,783
+Liabilities and Shareholders' Equity:
+Future policy benefits | $ | 5,112 | $ | 4,430 | $ | 4,859 | $ | 7,058
+Unearned premiums | — | — | — | 15
+Income taxes payable | — | 26 | — | 71
+Other liabilities | 699 | 544 | 311 | 387
+Shareholders' equity | 586 | 991 | 866 | 1,252
+Total liabilities & shareholders' equity | $ | 6,397 | $ | 5,991 | $ | 6,036 | $ | 8,783
+(1) Other assets includes Cost of Reinsurance of $1,682 and $516 as of September 30, 2026 and 2025, respectively, and $517 and $509 as of December 31, 2025 and 2024, respectively.
+6
+Aflac Re
+Quarterly Statements of Pretax Adjusted Earnings and Percentage Changes
+(In Millions)
+Period | Net Earned Premiums | % Change | Adjusted NII | % Change | Total Adjusted Revenues | % Change | Benefits & Claims, Net | % Change | Total Adjusted Expenses | % Change | Pretax Adjusted Earn. | % Change
+2024 | 575 | 122.9 | % | 83 | 232.0 | % | 658 | 132.5 | % | 371 | 103.8 | % | 164 | 124.7 | % | 123 | 339.3 | %
+2025 | 685 | 19.1 | 129 | 55.4 | 814 | 23.7 | 416 | 12.1 | 203 | 23.8 | 195 | 58.5
+2025 | 1 | 172 | 26.5 | 29 | 61.1 | 201 | 30.5 | 114 | 22.6 | 51 | 30.8 | 36 | 63.6
+2 | 178 | 39.1 | 33 | 65.0 | 211 | 42.6 | 118 | 38.8 | 53 | 43.2 | 40 | 53.8
+3 | 173 | 31.1 | 33 | 57.1 | 206 | 34.6 | 80 | 8.1 | 51 | 34.2 | 75 | 82.9
+4 | 162 | (9.5) | 34 | 41.7 | 196 | (3.4) | 104 | (12.6) | 48 | (4.0) | 44 | 29.4
+2026 | 1 | 158 | (8.1) | 36 | 24.1 | 194 | (3.5) | 100 | (12.3) | 48 | (5.9) | 46 | 27.8
+2 | 152 | (14.6) | 44 | 33.3 | 196 | (7.1) | 102 | (13.6) | 46 | (13.2) | 48 | 20.0
+3 | 230 | 32.9 | 48 | 45.5 | 278 | 35.0 | 78 | (2.5) | 70 | 37.3 | 130 | 73.3
+7
+Aflac Re
+Operating Ratios
+(Before Management Fee)
+Period | Total Benefit/ Premium | Total Adjusted Expenses/ Total Adjusted Revenue | Pretax Profit Margin
+2024 | 64.5 | % | 24.9 | % | 18.7 | %
+2025 | 60.7 | 24.9 | 24.0
+2026 YTD | 51.9 | 24.6 | 33.5
+2025 | 1 | 66.3 | 25.4 | 17.9
+2 | 66.3 | 25.1 | 19.0
+3 | 46.2 | 24.8 | 36.4
+4 | 64.2 | 24.5 | 22.4
+2026 | 1 | 63.3 | 24.7 | 23.7
+2 | 67.1 | 23.5 | 24.5
+3 | 33.9 | 25.2 | 46.8
+8
+Corporate and Other
+Statements of Pretax Adjusted Earnings
+(Before Management Fee)
+(In Millions)
+Years Ended December 31, | 3 Months Ended September 30, | 9 Months Ended September 30,
+2024 | 2025 | 2025 | 2026 | % Change | 2025 | 2026 | % Change
+Revenues:
+Total net earned premiums | $ | 106 | $ | 120 | $ | 41 | $ | 22 | (46.3) | % | $ | 95 | $ | 70 | (26.3) | %
+1 | Net investment income (1) | 26 | 144 | 54 | 30 | (44.4) | 135 | 100 | (25.9)
+2 | Amortized hedge income (2) | 208 | 193 | 43 | 28 | (34.9) | 154 | 101 | (34.4)
+Adjusted net investment income | 234 | 337 | 97 | 58 | (40.2) | 289 | 201 | (30.4)
+Other income | 9 | 6 | (1) | 2 | 300.0 | 3 | 4 | 33.3
+Total adjusted revenues | 349 | 463 | 137 | 82 | (40.1) | 387 | 275 | (28.9)
+Benefits and expenses:
+Total benefits and claims, net, excluding reserve remeasurement | 64 | 43 | 22 | 11 | (50.0) | % | 41 | 26 | (36.6) | %
+Reserve remeasurement (gain) loss | (28) | (2) | (3) | (16) | (433.3) | (4) | (18) | (350.0)
+Total benefits and claims, net | 36 | 41 | 19 | (5) | (126.3) | 37 | 8 | (78.4)
+Interest expense | 156 | 210 | 55 | 67 | 21.8 | 151 | 187 | 23.8
+Other adjusted expenses | 248 | 306 | 69 | 78 | 13.0 | 218 | 242 | 11.0
+Total benefits and adjusted expenses | 440 | 557 | 143 | 140 | (2.1) | 406 | 437 | 7.6
+Pretax adjusted earnings | $ | (91) | $ | (94) | $ | (6) | $ | (58) | (866.7) | % | $ | (19) | $ | (162) | (752.6) | %
+(1) The change in value of federal historic rehabilitation and solar investments in partnerships of $4 and $6 for the three-month periods and $15 and $22 for the nine-month periods ended September 30, 2026, and 2025, respectively, is included as a reduction to net investment income. Tax credits on these investments of $5 and $7 for the three-month periods and $16 and $24 for the nine-month periods ended September 30, 2026, and 2025, respectively, have been recorded as an income tax benefit in the consolidated statement of earnings.
+(2) See non-U.S. GAAP financial measures for the definition of amortized hedge cost/income.
+9
+Non-U.S. GAAP Financial Measures
+This document includes references to the Company’s financial performance measures which are not calculated in accordance with United States generally accepted accounting principles (U.S. GAAP) (non-U.S. GAAP). The financial measures exclude items that the Company believes may obscure the underlying fundamentals and trends in insurance operations because they tend to be driven by general economic conditions and events or related to infrequent activities not directly associated with insurance operations.
+The Company defines the non-U.S. GAAP financial measures included in this document as follows:
+• | Adjusted earnings are adjusted revenues less benefits and adjusted expenses. Adjusted earnings per share (basic or diluted) are the adjusted earnings for the period divided by the weighted average outstanding shares (basic or diluted) for the period presented. The adjustments to both revenues and expenses account for certain items that are outside of management’s control because they tend to be driven by general economic conditions and events or are related to infrequent activities not directly associated with insurance operations. Adjusted revenues are U.S. GAAP total revenues excluding adjusted net investment gains and losses. Adjusted expenses are U.S. GAAP total acquisition and operating expenses including the impact of interest from derivatives associated with notes payable but excluding any non-recurring or other items not associated with the normal course of the Company’s insurance operations and that do not reflect the Company's underlying business performance. Management uses adjusted earnings and adjusted earnings per diluted share to evaluate the financial performance of the Company’s insurance operations on a consolidated basis and believes that a presentation of these financial measures is vitally important to an understanding of the underlying profitability drivers and trends of the Company’s insurance business. The most comparable U.S. GAAP financial measures for adjusted earnings and adjusted earnings per share (basic or diluted) are net earnings and net earnings per share, respectively.
+• | Amortized hedge costs/income represent costs/income incurred or recognized as a result of using foreign currency derivatives to hedge certain foreign currency exchange risks. These amortized hedge costs/income are estimated at the inception of the derivatives based on the specific terms of each contract and are recognized on a straight-line basis over the contractual term of the derivative. The Company believes that amortized hedge costs/income measure the periodic currency risk management costs/income related to hedging certain foreign currency exchange risks and are an important component of net investment income. There is no comparable U.S. GAAP financial measure for amortized hedge costs/income.
+• | Adjusted net investment gains and losses are net investment gains and losses adjusted for i) amortized hedge cost/income related to foreign currency exposure management strategies and certain derivative activity, ii) net interest income/expense from foreign currency and interest rate derivatives associated with certain investment strategies, which are both reclassified to net investment income, and iii) the impact of interest from derivatives associated with notes payable, which is reclassified to interest expense as a component of total adjusted expenses. The Company considers adjusted net investment gains and losses important as it represents the remainder amount that is considered outside management’s control, while excluding the components that are within management’s control and are accordingly reclassified to net investment income and interest expense. The most comparable U.S. GAAP financial measure for adjusted net investment gains and losses is net investment gains and losses.
+10
+RECONCILIATION OF NET EARNINGS TO ADJUSTED EARNINGS
+(UNAUDITED – IN MILLIONS, EXCEPT FOR PER-SHARE AMOUNTS)
+THREE MONTHS ENDED SEPTEMBER 30, | 2026 | 2025 | % Change
+Net earnings | $ | 303 | $ | 1,639 | (81.5) | %
+Items impacting net earnings:
+Adjusted net investment (gains) losses | 1,026 | (335)
+Other and non-recurring (income) loss | — | 1
+Income tax (benefit) expense on items excluded from adjusted earnings | (166) | 22
+Tax valuation allowance | 51 | —
+Adjusted earnings | 1,214 | 1,327 | (8.5) | %
+1 | Current period foreign currency impact (1) | 14 | N/A
+2 | Adjusted earnings excluding current period foreign currency impact (2) | $ | 1,228 | $ | 1,327 | (7.5) | %
+Net earnings per diluted share | $ | 0.61 | $ | 3.08 | (80.2) | %
+Items impacting net earnings:
+Adjusted net investment (gains) losses | 2.06 | (0.63)
+Other and non-recurring (income) loss | — | —
+Income tax (benefit) expense on items excluded from adjusted earnings | (0.33) | 0.04
+Tax valuation allowance | 0.10 | —
+Adjusted earnings per diluted share | 2.43 | 2.49 | (2.4) | %
+Current period foreign currency impact (1) | 0.03 | N/A
+Adjusted earnings per diluted share excluding current period foreign currency impact (2) | $ | 2.46 | $ | 2.49 | (1.2) | %
+(1) Prior period foreign currency impact reflected as “N/A” to isolate change for current period only.
+(2) Amounts excluding current period foreign currency impact are computed using the average foreign currency exchange rate for the comparable prior-year period, which eliminates fluctuations driven solely by foreign currency exchange rate changes.
+11
+RECONCILIATION OF NET EARNINGS TO ADJUSTED EARNINGS
+(UNAUDITED – IN MILLIONS, EXCEPT FOR PER-SHARE AMOUNTS)
+NINE MONTHS ENDED SEPTEMBER 30, | 2026 | 2025 | % Change
+Net earnings | $ | 2,147 | $ | 2,267 | (5.3) | %
+Items impacting net earnings:
+Adjusted net investment (gains) losses | 1,029 | 966
+Other and non-recurring (income) loss | — | 54
+Income tax (benefit) expense on items excluded from adjusted earnings | (229) | (97)
+Tax valuation allowance | 51 | —
+Adjusted earnings | 2,998 | 3,190 | (6.0) | %
+1 | Current period foreign currency impact (1) | 49 | N/A
+2 | Adjusted earnings excluding current period foreign currency impact (2) | $ | 3,047 | $ | 3,190 | (4.5) | %
+Net earnings per diluted share | $ | 4.24 | $ | 4.21 | 0.7 | %
+Items impacting net earnings:
+Adjusted net investment (gains) losses | 2.03 | 1.79
+Other and non-recurring (income) loss | — | 0.10
+Income tax (benefit) expense on items excluded from adjusted earnings | (0.45) | (0.18)
+Tax valuation allowance | 0.10 | —
+Adjusted earnings per diluted share | 5.92 | 5.92 | — | %
+Current period foreign currency impact (1) | 0.10 | N/A
+Adjusted earnings per diluted share excluding current period foreign currency impact (2) | $ | 6.02 | $ | 5.92 | 1.7 | %
+(1) Prior period foreign currency impact reflected as “N/A” to isolate change for current period only.
+(2) Amounts excluding current period foreign currency impact are computed using the average foreign currency exchange rate for the comparable prior-year period, which eliminates fluctuations driven solely by foreign currency exchange rate changes.
+12
+RECONCILIATION OF NET INVESTMENT (GAINS) LOSSES TO ADJUSTED NET INVESTMENT (GAINS) LOSSES
+(UNAUDITED – IN MILLIONS)
+THREE MONTHS ENDED SEPTEMBER 30, | 2026 | 2025 | % Change
+Net investment (gains) losses | $ | 1,072 | $ | (275) | 489.8 | %
+Items impacting net investment (gains) losses:
+Amortized hedge costs | (11) | (13)
+Amortized hedge income | 14 | 20
+Net interest income (expense) from derivatives associated with certain investment strategies | (49) | (66)
+Impact of interest from derivatives associated with notes payable (1) | — | (1)
+Adjusted net investment (gains) losses | $ | 1,026 | $ | (335) | 406.3 | %
+(1) Amounts are included with interest expenses that are a component of adjusted expenses.
+13
+RECONCILIATION OF NET INVESTMENT (GAINS) LOSSES TO ADJUSTED NET INVESTMENT (GAINS) LOSSES
+(UNAUDITED – IN MILLIONS)
+NINE MONTHS ENDED SEPTEMBER 30, | 2026 | 2025 | % Change
+Net investment (gains) losses | $ | 1,176 | $ | 1,109 | 6.0 | %
+Items impacting net investment (gains) losses:
+Amortized hedge costs | (38) | (31)
+Amortized hedge income | 51 | 80
+Net interest income (expense) from derivatives associated with certain investment strategies | (160) | (195)
+Impact of interest from derivatives associated with notes payable (1) | — | 3
+Adjusted net investment (gains) losses | $ | 1,029 | $ | 966 | 6.5 | %
+(1) Amounts are included with interest expenses that are a component of adjusted expenses.
+14
+Operational Measures
+The Company defines the operational measures included in this document as follows:
+Operating ratios are used to evaluate the Company's financial condition and profitability. Examples include: (1) Ratios to total adjusted revenues, which present expenses as percentage of total revenues and (2) Ratios to total premium, including benefit ratio. Operating ratios include: Benefit Ratio and Expense Ratio.
+New money yield is gross yields earned on purchases of fixed maturities, loan receivables, and equities. Purchases exclude capitalized interest, securities lending/repurchase agreements, short-term/cash activity, and alternatives. New money yield for equities is based on the assumed dividend yield at the time of purchase. The new money yield for Aflac Japan excludes the impact of any derivatives and associated amortized hedge costs associated with USD-denominated investments. Management uses this metric as a leading indicator of future investment earning potential.
+Return on average invested assets is net investment income as a percentage of average invested assets during the period. Management uses this metric to demonstrate how the Company's actual net investment income results represent an overall return on the portfolio to provide a more comparative metric as the size of the Company's investment portfolio changes over time.
+Portfolio book yield expressed as a percentage of the investments' book value, represents the gross return expected to be realized on a security at a point in time and is calculated for fixed maturity securities, commercial mortgage and other loans and equity securities. It excludes amortized hedge costs, investments in limited partnerships and short-term securities. The yield assumes any early redemption options will be exercised. Management uses this metric to measure the future total return on the portfolio.
+15

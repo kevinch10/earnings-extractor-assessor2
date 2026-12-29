@@ -3552,5 +3552,93 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/exhibit991-q42026earningsp.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/0000876167-26-000145-index.htm",
     "saved_at": "2026-12-23T06:11:40+08:00"
+  },
+  {
+    "cik": "4977",
+    "company": "AFLAC INC",
+    "accession": "0001628280-26-080871",
+    "release_date": "2026-12-22",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 3271,
+        "unit": "USD millions",
+        "quote": "Total revenues | 18,927 | 17,164 | 4,740 | 3,271"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 303,
+        "unit": "USD millions",
+        "quote": "Net earnings | $ | 5,443 | $ | 3,646 | $ | 1,639 | $ | 303"
+      },
+      "diluted_eps": {
+        "value": 0.61,
+        "unit": "USD per share",
+        "quote": "Net earnings (diluted) | 9.63 | 6.82 | 3.08 | 0.61"
+      }
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/4977-0001628280-26-080871.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/ex991-historicalresultsfin.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/0001628280-26-080871-index.htm",
+    "saved_at": "2026-12-30T06:11:36+08:00"
+  },
+  {
+    "cik": "783412",
+    "company": "DAILY JOURNAL CORP",
+    "accession": "0001437749-26-040702",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 27.0,
+        "unit": "USD millions",
+        "quote": "Total consolidated revenue for the fourth quarter of fiscal 2026 was $27.0 million, a 5.1% decrease from the $28.4 million reported in the prior-year quarter"
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says both operating businesses grew revenue in fiscal 2026 and cash from operations rose substantially.",
+        "quote": "Both of our operating businesses grew their revenues, we generated substantially more cash from operations"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says recurring licensing and maintenance revenue kept growing and the public service fee business performed strongly.",
+        "quote": "I am particularly pleased with the continued growth in recurring licensing and maintenance revenues, which remain my favorite type of revenue, as well as the continued strong performance of our public service fee business."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CEO says market-value changes in the investment portfolio materially affected reported net results.",
+        "quote": "our consolidated reported net results were materially impacted by mark-to-market changes in our investment portfolio, which reflects broad market movements rather than the underlying performance of our operating businesses."
+      },
+      {
+        "id": "M4",
+        "topic": "revenue",
+        "claim": "The company says fourth-quarter revenue fell because consulting revenue at Journal Technologies was lower than in a strong prior-year quarter.",
+        "quote": "reflecting lower consulting revenue at Journal Technologies compared with a strong prior-year quarter."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of \"another year of good progress\" and is \"particularly pleased\" with recurring revenue, while noting the year was \"not without its challenges\"."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/783412-0001437749-26-040702.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
+    "saved_at": "2026-12-30T06:11:36+08:00"
   }
 ]
