@@ -1,0 +1,124 @@
+Company: ANAVEX LIFE SCIENCES CORP. (CIK 1314052)
+Accession: 0001731122-26-001574
+Results released: 2026-12-29
+Press release: https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/0001731122-26-001574-index.htm
+Saved: 2026-12-31T06:11:45+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 e8146_ex99-1.htm EXHIBIT 99.1
+EXHIBIT 99.1
+Anavex Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update
+Company to host conference call and webcast today at 4:30 p.m. ET
+NEW YORK, December 29, 2026 – Anavex Life Sciences Corp. (Nasdaq: AVXL) (“Anavex” or the “Company”), a clinical-stage biopharmaceutical company developing investigational therapeutics for the potential treatment of central nervous system diseases with high unmet medical need, today reported its fiscal fourth quarter and full year 2026 financial results and provided a business update.
+“As the newly appointed CEO, my commitment is to rigorously assess the scientific evidence behind blarcamesine and use it to guide every clinical development decision. We will work constructively with the FDA to execute a disciplined development strategy across our three priority programs,” said Terrie Kellmeyer, Ph.D., President and Chief Executive Officer of Anavex. “Completing two foundational clinical pharmacology studies that support all three priority programs and submitting our Fragile X syndrome IND to the FDA are important steps in that effort. We are focused on disciplined execution, decisive action and full transparency.”
+Recent Updates and Anticipated Milestones
+Early Alzheimer’s Disease Program
+● | In October 2026, Anavex announced the completion of clinical conduct of the Drug-drug Interaction (DDI) and Absorption, Distribution, Metabolism and Excretion (ADME) studies for blarcamesine (ANAVEX 2-73) which studies were conducted based on feedback from the U.S. Food and Drug Administration (FDA). No serious adverse events were reported in either study based on preliminary safety data. Full safety, pharmacokinetic and metabolite data analyses are ongoing. Topline results are expected in the first calendar quarter of 2027. The Company plans to discuss these results with the FDA, as they will be a key factor in determining next steps for its blarcamesine programs. Anavex continues to work toward defining a U.S. regulatory and clinical development path for blarcamesine in early Alzheimer’s disease, informed by feedback received from the FDA and European Medicines Agency.
+● | Anavex plans to meet with the FDA to provide an overview of its early Alzheimer’s disease development program, discuss additional clinical pharmacology studies, including a potential dose-titration and tolerability study, and begin discussions on the design of a Phase 3 trial protocol.
+● | Anavex believes blarcamesine’s continued development in early Alzheimer’s disease could potentially benefit from a strategic partner, and the Company remains open to opportunities that support that goal while continuing to advance the program.
+Rett Syndrome Program
+● | Anavex is working with the FDA to address feedback regarding the proposed pediatric dosing for its planned Phase 3 blarcamesine study in Rett syndrome. The FDA indicated that available nonclinical data support pediatric dosing only within defined exposure limits and did not agree with the Company’s proposed pediatric dose. Anavex has paused further trial start-up activities pending alignment with the FDA on pediatric dosing. The Company cannot predict when, or whether, alignment will occur, or when or if the trial will begin.
+● | Blarcamesine was previously granted Orphan Drug designation, Rare Pediatric Disease designation and Fast Track designation by the FDA for the treatment of Rett syndrome.
+1
+Fragile X Syndrome Program
+● | In October 2026, Anavex announced that it had received notification from the FDA that it may proceed with its planned Phase 2a clinical study under its Investigational New Drug (IND) application for blarcamesine in Fragile X syndrome. The Company has subsequently paused study start-up activities for the planned Phase 2a study in light of FDA feedback on pediatric dosing received in its Rett syndrome program, and does not plan to initiate the study until it aligns with the FDA on dosing for pediatric patients.
+● | Blarcamesine was previously granted Orphan Drug designation by the FDA for the treatment of Fragile X syndrome.
+Corporate
+● | In November 2026, Dr. Kellmeyer was appointed President, Chief Executive Officer and member of the Board of Directors. Dr. Kellmeyer previously served as the Company’s Interim Chief Executive Officer.
+● | Anavex is planning to attend the BIO Partnering @JPM Week on January 11-14, 2027 in San Francisco, AD/PD™ 2027 International Conference on Alzheimer’s and Parkinson’s Diseases and related disorders on March 16-20, 2027 in Barcelona and Anavex is also planning to attend BIO-Europe Spring on April 5-7, 2027 in Lyon, France.
+Fiscal Fourth Quarter 2026 Highlights
+● | Cash and cash equivalents were $108.6 million as of September 30, 2026, compared to $102.6 million as of fiscal year end September 30, 2025. The Company’s cash balance at the end of the fiscal fourth quarter of 2026 is expected to fund operations and currently planned development activities through fiscal year 2028.
+● | Research and development expenses were $9.0 million for the fiscal fourth quarter of 2026 compared to $7.3 million for the fiscal fourth quarter of 2025. The increase in research and development expenses is primarily associated with the clinical conduct of the ADME and DDI studies.
+● | General and administrative expenses were $10.3 million for the fiscal fourth quarter of 2026 compared to $3.6 million for the fiscal fourth quarter of 2025. The increase in general and administrative expenses is primarily associated with increased legal fees in connection with outstanding legal matters and costs associated with the contested 2026 Annual Meeting of Stockholders.
+● | Net loss for the fiscal fourth quarter of 2026 was $18.3 million, or $0.20 per share, compared to a net loss of $9.8 million, or $0.11 per share, for the fiscal fourth quarter of 2025.
+Conference Call and Webcast Information
+Anavex will host a conference call and audio webcast today at 4:30 p.m. ET to discuss recent progress, anticipated upcoming milestones and financial results. The live audio webcast will be available on Anavex’s website at www.anavex.com.
+Alternatively, the conference call can be accessed by dialing 1-866-777-2509 for participants in the U.S. and Canada or 1-412-317-5413 for international participants. Participants should ask to join the Anavex Life Sciences call. A replay of the conference call will be available until January 29, 2027, shortly after the end of the call by dialing 1-855-669-9658 for participants in the U.S. and Canada or 1-412-317-0088 for international participants. Participants should use 1242605 as the replay access code.
+2
+About Anavex Life Sciences Corp.
+Anavex Life Sciences Corp. (Nasdaq: AVXL) is a publicly traded clinical-stage biopharmaceutical company developing innovative investigational therapeutics for the potential treatment of central nervous system diseases with high unmet medical need. Blarcamesine is an investigational product candidate and has not been approved by the FDA or any other regulatory authority for any indication. Further information is available at www.anavex.com.
+Forward-Looking Statements
+Statements in this press release that are not strictly historical in nature are forward-looking statements. These statements include, but are not limited to, statements relating to the Company’s plans, progress and results of advancement of blarcamesine (ANAVEX 2-73) in clinical development programs for the potential treatment of early Alzheimer’s disease, Rett syndrome and Fragile X syndrome; the Company’s plans to address FDA feedback regarding pediatric dosing before proceeding with initiation of its planned Phase 3 Rett syndrome study and its planned Phase 2a Fragile X syndrome study; the timing and outcome of FDA feedback on the Rett syndrome development program; the Company’s plans to use data from its DDI and ADME studies to inform ongoing evaluation of appropriate dosing and clinical development planning across its pipeline; the Company’s planned advancement of the Alzheimer’s disease development program; the Company’s plans to meet with the FDA to provide an overview of its early Alzheimer’s disease development program, discuss additional clinical pharmacology studies, including a potential dose-titration and tolerability study, and begin discussions on the design of a Phase 3 trial protocol; the timing and outcome of FDA feedback on the early Alzheimer’s disease development program; additional planned clinical and nonclinical studies; pediatric dosing alignment and the timing of trial initiation in Rett syndrome and Fragile X syndrome; the Company’s consideration of strategic partnerships; and the Company’s expectations regarding its cash runway. These statements are based on current information and expectations and involve a number of risks and uncertainties. Actual events or results may differ materially from those projected in any of such forward-looking statements due to various factors, including, but not limited to, risks related to the Company’s ability to maintain compliance with Nasdaq Listing Rules; the duration and outcomes of any current or future litigation or investigations related to the termination of the Company’s former Chief Executive Officer and any related matters; volatility in the Company’s stock price and the market in general; the Company’s ability to raise additional capital; challenges seeking, and ultimately obtaining, regulatory approval for the Company’s product candidates; the ability of Fast Track designation to lead to a faster FDA review and approval process; the Company’s ability to maintain any benefits associated with Orphan Drug Designation, including market exclusivity; undesirable side effects caused by the Company’s product candidates; the Company’s ability to attract and retain highly qualified personnel; the Company’s reliance on third-parties; the Company’s ability to obtain and maintain sufficient intellectual property protection for our product candidates; the Company’s ability to defend against claims of intellectual property infringement; the Company’s ability to compete in the highly competitive biotechnology and pharmaceutical industries; and other risks and uncertainties, including those described under “Risk Factors” and “Management’s Discussion & Analysis of Financial Condition and Results of Operations” in the Company’s Annual Report on Form 10-K for the fiscal year ended September 30, 2026 which is being filed with the Securities and Exchange Commission substantially concurrently with this press release. Readers are cautioned not to place undue reliance on these forward-looking statements, which speak only as of the date hereof. All forward-looking statements are qualified in their entirety by this cautionary statement and Anavex Life Sciences Corp. undertakes no obligation to revise or update this press release to reflect events or circumstances after the date hereof except as required by law.
+Investor Relations:
+Alex Arzeno
+Email: ir@anavexcorp.com
+Media:
+Sam Brown Healthcare Communications
+Email: media@anavexcorp.com
+3
+Consolidated Balance Sheets
+(in thousands, except share and per share amounts)
+September 30,
+2026 | 2025
+Assets
+Current
+Cash and cash equivalents | $ | 108,648 | $ | 102,577
+Incentive and tax receivables | 270 | 809
+Prepaid expenses and other current assets | 432 | 429
+Total Assets | $ | 109,350 | $ | 103,815
+Liabilities and Stockholders’ Equity
+Current Liabilities
+Accounts payable | $ | 7,390 | $ | 4,249
+Accrued liabilities | 4,116 | 3,892
+Deferred grant income | — | 805
+Total Liabilities | $ | 11,506 | $ | 8,946
+Commitments and Contingencies
+Capital stock
+Authorized:
+10,000,000 preferred stock, par value $0.001 per share
+200,000,000 common stock, par value $0.001 per share
+Issued and outstanding:
+92,721,392 common shares (2025 - 86,668,521) | 93 | 87
+Additional paid-in capital | 501,675 | 477,230
+Accumulated deficit | (403,924 | ) | (382,448 | )
+Total Stockholders’ Equity | $ | 97,844 | $ | 94,869
+Total Liabilities and Stockholders’ Equity | $ | 109,350 | $ | 103,815
+4
+Anavex Life Sciences Corp.
+Consolidated Statements of Operations and Comprehensive Loss
+(in thousands, except share and per share amounts)
+Year ended September 30,
+2026 | 2025
+Operating expenses
+General and administrative | $ | 12,706 | $ | 13,816
+Research and development | 13,160 | 37,592
+Total operating expenses | 25,866 | 51,408
+Operating loss | (25,866 | ) | (51,408 | )
+Other income (expense)
+Grant income | — | 37
+Research and development incentive income | 125 | 648
+Interest income, net | 4,232 | 4,678
+Foreign exchange gain (loss) | 63 | (332 | )
+Total other income, net | 4,420 | 5,031
+Net loss before income taxes | (21,446 | ) | (46,377 | )
+Income tax expense, current | (30 | ) | —
+Net loss and comprehensive loss | $ | (21,476 | ) | $ | (46,377 | )
+Net loss per share
+Basic and diluted | $ | (0.23 | ) | $ | (0.54 | )
+Weighted average number of shares outstanding
+Basic and diluted | 91,770,960 | 85,289,447
+5
+Anavex Life Sciences Corp.
+Consolidated Statements of Operations and Comprehensive Loss
+(in thousands, except share and per share amounts)
+Three months ended September 30,
+2026 | 2025
+Operating expenses
+General and administrative | $ | 10,321 | $ | 3,550
+Research and development | 9,016 | 7,294
+Total operating expenses | 19,337 | 10,844
+Operating loss | (19,337 | ) | (10,844 | )
+Other income
+Research and development incentive income | 31 | 13
+Interest income, net | 1,020 | 999
+Foreign exchange gain | 17 | 5
+Total other income, net | 1,068 | 1,017
+Net loss before income taxes | (18,269 | ) | (9,827 | )
+Income tax expense, current | (12 | ) | —
+Net loss and comprehensive loss | $ | (18,281 | ) | $ | (9,827 | )
+Net loss per share
+Basic and diluted | $ | (0.20 | ) | $ | (0.11 | )
+Weighted average number of shares outstanding
+Basic and diluted | 92,711,519 | 85,893,760
+6

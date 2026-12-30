@@ -3640,5 +3640,92 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
     "saved_at": "2026-12-30T06:11:36+08:00"
+  },
+  {
+    "cik": "1314052",
+    "company": "ANAVEX LIFE SCIENCES CORP.",
+    "accession": "0001731122-26-001574",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": {
+        "value": -19.337,
+        "unit": "USD millions",
+        "quote": "Operating loss | (19,337"
+      },
+      "net_income": {
+        "value": -18.281,
+        "unit": "USD millions",
+        "quote": "Net loss and comprehensive loss | $ | (18,281"
+      },
+      "diluted_eps": {
+        "value": -0.2,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | (0.20"
+      }
+    },
+    "guidance": {
+      "text": "The company expects its cash at the end of the fiscal fourth quarter of 2026 to fund operations and currently planned development through fiscal year 2028.",
+      "quote": "The Company’s cash balance at the end of the fiscal fourth quarter of 2026 is expected to fund operations and currently planned development activities through fiscal year 2028."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The company says its fiscal fourth-quarter net loss was $18.3 million, compared with $9.8 million a year earlier.",
+        "quote": "Net loss for the fiscal fourth quarter of 2026 was $18.3 million, or $0.20 per share, compared to a net loss of $9.8 million, or $0.11 per share, for the fiscal fourth quarter of 2025."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The company says fourth-quarter research and development expenses rose to $9.0 million from $7.3 million.",
+        "quote": "Research and development expenses were $9.0 million for the fiscal fourth quarter of 2026 compared to $7.3 million for the fiscal fourth quarter of 2025."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company says fourth-quarter general and administrative expenses rose to $10.3 million from $3.6 million.",
+        "quote": "General and administrative expenses were $10.3 million for the fiscal fourth quarter of 2026 compared to $3.6 million for the fiscal fourth quarter of 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company says it cannot predict when or whether it will agree paediatric dosing with the FDA, or whether its Rett syndrome trial will begin.",
+        "quote": "The Company cannot predict when, or whether, alignment will occur, or when or if the trial will begin."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls two completed studies and an FDA submission \"important steps\", while the company says it has paused start-up work on two planned trials."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1314052-0001731122-26-001574.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/0001731122-26-001574-index.htm",
+    "saved_at": "2026-12-31T06:11:45+08:00"
+  },
+  {
+    "cik": "2028834",
+    "company": "21Shares Solana Staking ETF",
+    "accession": "0001213900-26-133568",
+    "release_date": "2026-12-29",
+    "period_end": "2026-12-29",
+    "period_label": "closure notice dated 29 December 2026 (no quarter reported)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/2028834-0001213900-26-133568.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea031672601ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/0001213900-26-133568-index.htm",
+    "saved_at": "2026-12-31T06:11:45+08:00"
   }
 ]
